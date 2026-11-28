@@ -1066,8 +1066,8 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 106,
-      "channels": 106,
+      "input_channels": 105,
+      "channels": 105,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
@@ -1076,10 +1076,10 @@
       "groups": {
         "央视": 27,
         "卫视": 20,
-        "其它": 59
+        "其它": 58
       },
-      "bytes": 99983,
-      "sha256": "ed4da67380f545615c7e7ca4fec7b52e4b3a9aef9326a2cce2dba2e37bac478e",
+      "bytes": 99066,
+      "sha256": "77bb9cc534d66b42e22d582d97027eb1244a506176bdf67cc850f4d0f4051e6e",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -1099,7 +1099,7 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 106,
+        "fetched_channels": 105,
         "failed_channels": [
           {
             "name": "广东卫视",
@@ -1107,19 +1107,24 @@
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
-            "name": "海峡卫视",
-            "pid": "849119120",
+            "name": "东南卫视",
+            "pid": "849116810",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "上视东方影视",
+            "pid": "617290047",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-11-28T15:12:58+00:00"
+        "fetched_at": "2026-11-28T22:20:15+00:00"
       }
     }
   },
   "file_count": 9,
   "province_count": 4,
-  "total_channels": 1197,
+  "total_channels": 1196,
   "current_provider_count": 8,
   "retained_provider_count": 0
 }
