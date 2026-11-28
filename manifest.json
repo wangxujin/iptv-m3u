@@ -6,138 +6,6 @@
   "epg_url": "https://gh-proxy.com/https://raw.githubusercontent.com/wangxujin/iptv-m3u/refs/heads/main/epg.xml.gz",
   "playback_tested": false,
   "providers": {
-    "北京移动": {
-      "input_channels": 141,
-      "channels": 140,
-      "duplicates_removed": 1,
-      "exact_url_duplicates_removed": 0,
-      "channel_duplicates_removed": 1,
-      "selection_policy": "one_uhd_and_one_other_newest_update_multicast_tie",
-      "invalid_or_non_http_removed": 0,
-      "groups": {
-        "超清体验": 13,
-        "央视频道": 25,
-        "卫视频道": 36,
-        "体育频道": 3,
-        "少儿频道": 5,
-        "影视频道": 11,
-        "纪实频道": 1,
-        "新闻频道": 3,
-        "其他": 43
-      },
-      "bytes": 27274,
-      "sha256": "949fc6164b19ffe1132ab290b581805fa56eb42ec42dd653b5a04f57592fdbca",
-      "source": {
-        "servers": [
-          {
-            "id": "32db6220",
-            "type": "multicast",
-            "channels": 141,
-            "updated_at": "2026-11-28 23:15:30",
-            "download_mode": "download",
-            "response_bytes": 30335,
-            "ownership_source": "detail",
-            "detail_owner": "北京北京组播 北京移动",
-            "sha256": "bb86ea66636fabc3e5cace9cafb54e65ab436d17618b42c71f3e998ff9939d67"
-          }
-        ],
-        "kind": "website",
-        "url": "https://iptv.cqshushu.com/index.php",
-        "protocol": "index",
-        "source_types": [
-          "hotel",
-          "multicast"
-        ],
-        "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
-        "checked_provinces": [
-          "北京",
-          "浙江",
-          "湖南",
-          "河北"
-        ],
-        "page_policy": {
-          "size": 10,
-          "normal": 5,
-          "fallback_if_empty": 8
-        },
-        "pages": {
-          "北京": 5,
-          "浙江": 5,
-          "湖南": 5,
-          "河北": 5
-        },
-        "metrics": {
-          "requests": 40,
-          "retries": 2,
-          "http_429": 2,
-          "rate_recoveries": 1,
-          "stages": {
-            "home": {
-              "requests": 1,
-              "retries": 0,
-              "network_seconds": 0.603,
-              "statuses": {
-                "200": 1
-              },
-              "failures": 0
-            },
-            "script": {
-              "requests": 1,
-              "retries": 0,
-              "network_seconds": 0.037,
-              "statuses": {
-                "200": 1
-              },
-              "failures": 0
-            },
-            "list": {
-              "requests": 22,
-              "retries": 2,
-              "network_seconds": 8.136,
-              "statuses": {
-                "200": 20,
-                "429": 2
-              },
-              "failures": 2
-            },
-            "detail": {
-              "requests": 8,
-              "retries": 0,
-              "network_seconds": 13.798,
-              "statuses": {
-                "200": 8
-              },
-              "failures": 0
-            },
-            "m3u_download": {
-              "requests": 8,
-              "retries": 0,
-              "network_seconds": 5.431,
-              "statuses": {
-                "200": 8
-              },
-              "failures": 0
-            }
-          },
-          "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
-          },
-          "cooldown_events": {
-            "http_429": 2
-          },
-          "playlist_results": {
-            "download": {
-              "success": 8
-            }
-          },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
-        }
-      },
-      "retained": false
-    },
     "北京联通": {
       "input_channels": 138,
       "channels": 135,
@@ -157,20 +25,20 @@
         "新闻频道": 3,
         "其他": 42
       },
-      "bytes": 25956,
-      "sha256": "997480dcec778cacb25c6d789bf0a9dee6063d3f0beae4f5ec33bc7c8f2f3d06",
+      "bytes": 26091,
+      "sha256": "a738faa42968d95d82264f0f43f50885b45a0be10fcba58a12a9dcafba016ae9",
       "source": {
         "servers": [
           {
-            "id": "447b3edf",
+            "id": "12309cdc",
             "type": "multicast",
             "channels": 138,
-            "updated_at": "2026-11-28 23:12:28",
+            "updated_at": "2026-11-29 06:21:16",
             "download_mode": "download",
-            "response_bytes": 28566,
+            "response_bytes": 28704,
             "ownership_source": "detail",
             "detail_owner": "北京组播 北京联通",
-            "sha256": "71f7f46f1f560612e46fa329b74299042b976aeb27edc37908f0d7a7adbf51ed"
+            "sha256": "e9d5d35428ae94eed9dff0204f1353d665f98f874ef804020124f285f594c47b"
           }
         ],
         "kind": "website",
@@ -181,7 +49,7 @@
           "multicast"
         ],
         "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
+        "fetched_at": "2026-11-28T22:20:53+00:00",
         "checked_provinces": [
           "北京",
           "浙江",
@@ -200,15 +68,15 @@
           "河北": 5
         },
         "metrics": {
-          "requests": 40,
+          "requests": 38,
           "retries": 2,
           "http_429": 2,
-          "rate_recoveries": 1,
+          "rate_recoveries": 0,
           "stages": {
             "home": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.603,
+              "network_seconds": 0.519,
               "statuses": {
                 "200": 1
               },
@@ -217,7 +85,7 @@
             "script": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.037,
+              "network_seconds": 0.031,
               "statuses": {
                 "200": 1
               },
@@ -226,7 +94,7 @@
             "list": {
               "requests": 22,
               "retries": 2,
-              "network_seconds": 8.136,
+              "network_seconds": 5.356,
               "statuses": {
                 "200": 20,
                 "429": 2
@@ -234,38 +102,38 @@
               "failures": 2
             },
             "detail": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 13.798,
+              "network_seconds": 5.616,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             },
             "m3u_download": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 5.431,
+              "network_seconds": 3.727,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             }
           },
           "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
+            "rate_interval": 621.049,
+            "http_429": 225.417
           },
           "cooldown_events": {
             "http_429": 2
           },
           "playlist_results": {
             "download": {
-              "success": 8
+              "success": 7
             }
           },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
+          "current_interval_seconds": 15,
+          "elapsed_seconds": 485.93
         }
       },
       "retained": false
@@ -291,19 +159,19 @@
         "其他": 193
       },
       "bytes": 57857,
-      "sha256": "59f94e3a6e44a8b75c2ae69e9b0c12afc2f5c461f0572ce12cf80c2fece72bce",
+      "sha256": "6bc65e65e34938ccba7543dbf136499a7a95af167089f5466d909cd3ee6033de",
       "source": {
         "servers": [
           {
-            "id": "9d25cb20",
+            "id": "3ce258e8",
             "type": "multicast",
             "channels": 310,
-            "updated_at": "2026-11-28 23:20:06",
+            "updated_at": "2026-11-29 06:18:43",
             "download_mode": "download",
-            "response_bytes": 68802,
+            "response_bytes": 69732,
             "ownership_source": "detail",
-            "detail_owner": "河北邯郸组播 河北电信",
-            "sha256": "650c89e7ef9e97563271f7b2738d6ec29256787c6d9084a19f1cf2a9a48cf78e"
+            "detail_owner": "河北石家庄组播 河北电信",
+            "sha256": "b265fcacd35b660230d09ec8722b5e4d6c54e0f8d4f11571b82aa267da0d3985"
           }
         ],
         "kind": "website",
@@ -314,7 +182,7 @@
           "multicast"
         ],
         "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
+        "fetched_at": "2026-11-28T22:20:53+00:00",
         "checked_provinces": [
           "北京",
           "浙江",
@@ -333,15 +201,15 @@
           "河北": 5
         },
         "metrics": {
-          "requests": 40,
+          "requests": 38,
           "retries": 2,
           "http_429": 2,
-          "rate_recoveries": 1,
+          "rate_recoveries": 0,
           "stages": {
             "home": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.603,
+              "network_seconds": 0.519,
               "statuses": {
                 "200": 1
               },
@@ -350,7 +218,7 @@
             "script": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.037,
+              "network_seconds": 0.031,
               "statuses": {
                 "200": 1
               },
@@ -359,7 +227,7 @@
             "list": {
               "requests": 22,
               "retries": 2,
-              "network_seconds": 8.136,
+              "network_seconds": 5.356,
               "statuses": {
                 "200": 20,
                 "429": 2
@@ -367,74 +235,76 @@
               "failures": 2
             },
             "detail": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 13.798,
+              "network_seconds": 5.616,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             },
             "m3u_download": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 5.431,
+              "network_seconds": 3.727,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             }
           },
           "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
+            "rate_interval": 621.049,
+            "http_429": 225.417
           },
           "cooldown_events": {
             "http_429": 2
           },
           "playlist_results": {
             "download": {
-              "success": 8
+              "success": 7
             }
           },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
+          "current_interval_seconds": 15,
+          "elapsed_seconds": 485.93
         }
       },
       "retained": false
     },
     "河北联通": {
-      "input_channels": 145,
-      "channels": 82,
-      "duplicates_removed": 63,
-      "exact_url_duplicates_removed": 60,
-      "channel_duplicates_removed": 3,
+      "input_channels": 313,
+      "channels": 294,
+      "duplicates_removed": 19,
+      "exact_url_duplicates_removed": 0,
+      "channel_duplicates_removed": 19,
       "selection_policy": "one_uhd_and_one_other_newest_update_multicast_tie",
       "invalid_or_non_http_removed": 0,
       "groups": {
-        "央视频道": 18,
-        "卫视频道": 32,
+        "超清体验": 4,
+        "央视频道": 26,
+        "卫视频道": 24,
         "体育频道": 1,
-        "少儿频道": 3,
-        "影视频道": 3,
-        "纪实频道": 1,
-        "新闻频道": 2,
-        "其他": 22
+        "港澳台": 2,
+        "少儿频道": 5,
+        "影视频道": 8,
+        "纪实频道": 2,
+        "新闻频道": 14,
+        "其他": 208
       },
-      "bytes": 19379,
-      "sha256": "03f0003433ac7f629e22fd2fdbb2940be99def4bdd88449569d09dbfb2900e1d",
+      "bytes": 58024,
+      "sha256": "7bf3436862acb62c44fc2ac6a093940bdddf5e9ce715629c8ef579646519c070",
       "source": {
         "servers": [
           {
-            "id": "4aa312fe",
-            "type": "hotel",
-            "channels": 145,
-            "updated_at": "2026-11-28 23:17:47",
+            "id": "537b7d5e",
+            "type": "multicast",
+            "channels": 313,
+            "updated_at": "2026-11-29 06:26:55",
             "download_mode": "download",
-            "response_bytes": 37246,
+            "response_bytes": 69880,
             "ownership_source": "detail",
-            "detail_owner": "河北邯郸酒店 河北联通",
-            "sha256": "3bc22be49d039623469228f7893f0ec10798340204567960c3fdc3988e27f84b"
+            "detail_owner": "河北石家庄组播 河北联通",
+            "sha256": "c18f5aa44d8c2106679dbe131ae639d54e3d22d60696e462db593a2e5172da88"
           }
         ],
         "kind": "website",
@@ -445,7 +315,7 @@
           "multicast"
         ],
         "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
+        "fetched_at": "2026-11-28T22:20:53+00:00",
         "checked_provinces": [
           "北京",
           "浙江",
@@ -464,15 +334,15 @@
           "河北": 5
         },
         "metrics": {
-          "requests": 40,
+          "requests": 38,
           "retries": 2,
           "http_429": 2,
-          "rate_recoveries": 1,
+          "rate_recoveries": 0,
           "stages": {
             "home": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.603,
+              "network_seconds": 0.519,
               "statuses": {
                 "200": 1
               },
@@ -481,7 +351,7 @@
             "script": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.037,
+              "network_seconds": 0.031,
               "statuses": {
                 "200": 1
               },
@@ -490,7 +360,7 @@
             "list": {
               "requests": 22,
               "retries": 2,
-              "network_seconds": 8.136,
+              "network_seconds": 5.356,
               "statuses": {
                 "200": 20,
                 "429": 2
@@ -498,38 +368,38 @@
               "failures": 2
             },
             "detail": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 13.798,
+              "network_seconds": 5.616,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             },
             "m3u_download": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 5.431,
+              "network_seconds": 3.727,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             }
           },
           "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
+            "rate_interval": 621.049,
+            "http_429": 225.417
           },
           "cooldown_events": {
             "http_429": 2
           },
           "playlist_results": {
             "download": {
-              "success": 8
+              "success": 7
             }
           },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
+          "current_interval_seconds": 15,
+          "elapsed_seconds": 485.93
         }
       },
       "retained": false
@@ -553,20 +423,20 @@
         "新闻频道": 6,
         "其他": 34
       },
-      "bytes": 22110,
-      "sha256": "31f5f6b583f116d041e1b1535e7eeb5501b741d0379d1e5e3049d5f40cd41c8f",
+      "bytes": 22224,
+      "sha256": "32178022d51583fc3648064b4438da1a9326b40ff356ab04ec6598f3a93f0597",
       "source": {
         "servers": [
           {
-            "id": "df13f434",
+            "id": "5c078123",
             "type": "multicast",
             "channels": 199,
-            "updated_at": "2026-11-28 23:16:21",
+            "updated_at": "2026-11-29 06:22:59",
             "download_mode": "download",
-            "response_bytes": 42225,
+            "response_bytes": 42424,
             "ownership_source": "detail",
             "detail_owner": "浙江温州组播 浙江电信",
-            "sha256": "9d4dca377d106fa059210ad71bf6f4ca9e385d1c943ffe7745d4ea2190cc0e31"
+            "sha256": "435f49cc7bd39baa0998b7bfba95eb18d2ec2c188c44e7160c996a1bfd2258a1"
           }
         ],
         "kind": "website",
@@ -577,7 +447,7 @@
           "multicast"
         ],
         "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
+        "fetched_at": "2026-11-28T22:20:53+00:00",
         "checked_provinces": [
           "北京",
           "浙江",
@@ -596,15 +466,15 @@
           "河北": 5
         },
         "metrics": {
-          "requests": 40,
+          "requests": 38,
           "retries": 2,
           "http_429": 2,
-          "rate_recoveries": 1,
+          "rate_recoveries": 0,
           "stages": {
             "home": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.603,
+              "network_seconds": 0.519,
               "statuses": {
                 "200": 1
               },
@@ -613,7 +483,7 @@
             "script": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.037,
+              "network_seconds": 0.031,
               "statuses": {
                 "200": 1
               },
@@ -622,7 +492,7 @@
             "list": {
               "requests": 22,
               "retries": 2,
-              "network_seconds": 8.136,
+              "network_seconds": 5.356,
               "statuses": {
                 "200": 20,
                 "429": 2
@@ -630,38 +500,38 @@
               "failures": 2
             },
             "detail": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 13.798,
+              "network_seconds": 5.616,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             },
             "m3u_download": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 5.431,
+              "network_seconds": 3.727,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             }
           },
           "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
+            "rate_interval": 621.049,
+            "http_429": 225.417
           },
           "cooldown_events": {
             "http_429": 2
           },
           "playlist_results": {
             "download": {
-              "success": 8
+              "success": 7
             }
           },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
+          "current_interval_seconds": 15,
+          "elapsed_seconds": 485.93
         }
       },
       "retained": false
@@ -693,7 +563,7 @@
             "id": "d64b1700",
             "type": "multicast",
             "channels": 181,
-            "updated_at": "2026-11-28 23:16:42",
+            "updated_at": "2026-11-29 06:23:30",
             "download_mode": "download",
             "response_bytes": 39602,
             "ownership_source": "detail",
@@ -709,7 +579,7 @@
           "multicast"
         ],
         "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
+        "fetched_at": "2026-11-28T22:20:53+00:00",
         "checked_provinces": [
           "北京",
           "浙江",
@@ -728,15 +598,15 @@
           "河北": 5
         },
         "metrics": {
-          "requests": 40,
+          "requests": 38,
           "retries": 2,
           "http_429": 2,
-          "rate_recoveries": 1,
+          "rate_recoveries": 0,
           "stages": {
             "home": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.603,
+              "network_seconds": 0.519,
               "statuses": {
                 "200": 1
               },
@@ -745,7 +615,7 @@
             "script": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.037,
+              "network_seconds": 0.031,
               "statuses": {
                 "200": 1
               },
@@ -754,7 +624,7 @@
             "list": {
               "requests": 22,
               "retries": 2,
-              "network_seconds": 8.136,
+              "network_seconds": 5.356,
               "statuses": {
                 "200": 20,
                 "429": 2
@@ -762,38 +632,38 @@
               "failures": 2
             },
             "detail": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 13.798,
+              "network_seconds": 5.616,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             },
             "m3u_download": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 5.431,
+              "network_seconds": 3.727,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             }
           },
           "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
+            "rate_interval": 621.049,
+            "http_429": 225.417
           },
           "cooldown_events": {
             "http_429": 2
           },
           "playlist_results": {
             "download": {
-              "success": 8
+              "success": 7
             }
           },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
+          "current_interval_seconds": 15,
+          "elapsed_seconds": 485.93
         }
       },
       "retained": false
@@ -826,7 +696,7 @@
             "id": "42dc13cc",
             "type": "multicast",
             "channels": 330,
-            "updated_at": "2026-11-28 23:18:12",
+            "updated_at": "2026-11-29 06:28:10",
             "download_mode": "download",
             "response_bytes": 71037,
             "ownership_source": "detail",
@@ -842,7 +712,7 @@
           "multicast"
         ],
         "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
+        "fetched_at": "2026-11-28T22:20:53+00:00",
         "checked_provinces": [
           "北京",
           "浙江",
@@ -861,15 +731,15 @@
           "河北": 5
         },
         "metrics": {
-          "requests": 40,
+          "requests": 38,
           "retries": 2,
           "http_429": 2,
-          "rate_recoveries": 1,
+          "rate_recoveries": 0,
           "stages": {
             "home": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.603,
+              "network_seconds": 0.519,
               "statuses": {
                 "200": 1
               },
@@ -878,7 +748,7 @@
             "script": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.037,
+              "network_seconds": 0.031,
               "statuses": {
                 "200": 1
               },
@@ -887,7 +757,7 @@
             "list": {
               "requests": 22,
               "retries": 2,
-              "network_seconds": 8.136,
+              "network_seconds": 5.356,
               "statuses": {
                 "200": 20,
                 "429": 2
@@ -895,38 +765,38 @@
               "failures": 2
             },
             "detail": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 13.798,
+              "network_seconds": 5.616,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             },
             "m3u_download": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 5.431,
+              "network_seconds": 3.727,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             }
           },
           "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
+            "rate_interval": 621.049,
+            "http_429": 225.417
           },
           "cooldown_events": {
             "http_429": 2
           },
           "playlist_results": {
             "download": {
-              "success": 8
+              "success": 7
             }
           },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
+          "current_interval_seconds": 15,
+          "elapsed_seconds": 485.93
         }
       },
       "retained": false
@@ -955,7 +825,7 @@
             "id": "aaecff45",
             "type": "hotel",
             "channels": 61,
-            "updated_at": "2026-11-28 23:19:41",
+            "updated_at": "2026-11-29 06:28:40",
             "download_mode": "download",
             "response_bytes": 12548,
             "ownership_source": "detail",
@@ -971,7 +841,7 @@
           "multicast"
         ],
         "selection_policy": "one_server_per_provider_multicast_first_newest_within_type",
-        "fetched_at": "2026-11-28T15:13:15+00:00",
+        "fetched_at": "2026-11-28T22:20:53+00:00",
         "checked_provinces": [
           "北京",
           "浙江",
@@ -990,15 +860,15 @@
           "河北": 5
         },
         "metrics": {
-          "requests": 40,
+          "requests": 38,
           "retries": 2,
           "http_429": 2,
-          "rate_recoveries": 1,
+          "rate_recoveries": 0,
           "stages": {
             "home": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.603,
+              "network_seconds": 0.519,
               "statuses": {
                 "200": 1
               },
@@ -1007,7 +877,7 @@
             "script": {
               "requests": 1,
               "retries": 0,
-              "network_seconds": 0.037,
+              "network_seconds": 0.031,
               "statuses": {
                 "200": 1
               },
@@ -1016,7 +886,7 @@
             "list": {
               "requests": 22,
               "retries": 2,
-              "network_seconds": 8.136,
+              "network_seconds": 5.356,
               "statuses": {
                 "200": 20,
                 "429": 2
@@ -1024,38 +894,38 @@
               "failures": 2
             },
             "detail": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 13.798,
+              "network_seconds": 5.616,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             },
             "m3u_download": {
-              "requests": 8,
+              "requests": 7,
               "retries": 0,
-              "network_seconds": 5.431,
+              "network_seconds": 3.727,
               "statuses": {
-                "200": 8
+                "200": 7
               },
               "failures": 0
             }
           },
           "worker_wait_seconds": {
-            "rate_interval": 578.171,
-            "http_429": 230.459
+            "rate_interval": 621.049,
+            "http_429": 225.417
           },
           "cooldown_events": {
             "http_429": 2
           },
           "playlist_results": {
             "download": {
-              "success": 8
+              "success": 7
             }
           },
-          "current_interval_seconds": 10.0,
-          "elapsed_seconds": 445.97
+          "current_interval_seconds": 15,
+          "elapsed_seconds": 485.93
         }
       },
       "retained": false
@@ -1122,9 +992,9 @@
       }
     }
   },
-  "file_count": 9,
+  "file_count": 8,
   "province_count": 4,
-  "total_channels": 1196,
-  "current_provider_count": 8,
+  "total_channels": 1268,
+  "current_provider_count": 7,
   "retained_provider_count": 0
 }
