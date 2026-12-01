@@ -939,20 +939,20 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 97,
-      "channels": 97,
+      "input_channels": 108,
+      "channels": 108,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
       "selection_policy": "first_success_by_name_upstream_order",
       "invalid_or_non_http_removed": 0,
       "groups": {
-        "央视": 21,
-        "卫视": 19,
-        "其它": 57
+        "央视": 27,
+        "卫视": 22,
+        "其它": 59
       },
-      "bytes": 91439,
-      "sha256": "4a19549b30691f06adef45713e89e577f874cee04992509cc372d0f7b4c82b42",
+      "bytes": 101871,
+      "sha256": "4bfe115c82923617a7dd1878315eeb113a04af6687b401ca398566363da5d40f",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -972,72 +972,16 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 97,
-        "failed_channels": [
-          {
-            "name": "CCTV5+体育赛事",
-            "pid": "641886773",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "CCTV11戏曲",
-            "pid": "667987558",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "CCTV14少儿",
-            "pid": "624878440",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "CCTV15音乐",
-            "pid": "673168223",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "CGTN外语纪录",
-            "pid": "609006487",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "老故事",
-            "pid": "884121956",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "东南卫视",
-            "pid": "849116810",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "海峡卫视",
-            "pid": "849119120",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "中国农林卫视",
-            "pid": "956904896",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "南京十八频道",
-            "pid": "838151753",
-            "reason": "ReadTimeout"
-          },
-          {
-            "name": "武术世界",
-            "pid": "958475359",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          }
-        ],
+        "fetched_channels": 108,
+        "failed_channels": [],
         "failed_categories": [],
-        "fetched_at": "2026-12-01T06:27:33+00:00"
+        "fetched_at": "2026-12-01T10:28:48+00:00"
       }
     }
   },
   "file_count": 8,
   "province_count": 4,
-  "total_channels": 1341,
+  "total_channels": 1352,
   "current_provider_count": 7,
   "retained_provider_count": 0
 }
