@@ -962,11 +962,11 @@
       "invalid_or_non_http_removed": 0,
       "groups": {
         "央视": 27,
-        "卫视": 20,
-        "其它": 59
+        "卫视": 21,
+        "其它": 58
       },
-      "bytes": 99975,
-      "sha256": "f24c0d740e266999df47799730e1697b130ce2582345fabf73b3bbe02a1f9130",
+      "bytes": 100002,
+      "sha256": "341210462cc90d86b8210b6a236bca62af274c6f0c62ea6f5dcd6e5e2f8ff568",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -989,18 +989,18 @@
         "fetched_channels": 106,
         "failed_channels": [
           {
-            "name": "东南卫视",
-            "pid": "849116810",
+            "name": "青海卫视",
+            "pid": "947472506",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
-            "name": "海峡卫视",
-            "pid": "849119120",
+            "name": "上视东方影视",
+            "pid": "617290047",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-02T10:21:11+00:00"
+        "fetched_at": "2026-12-02T13:27:18+00:00"
       }
     }
   },
