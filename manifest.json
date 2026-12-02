@@ -939,8 +939,8 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 108,
-      "channels": 108,
+      "input_channels": 106,
+      "channels": 106,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
@@ -948,11 +948,11 @@
       "invalid_or_non_http_removed": 0,
       "groups": {
         "央视": 27,
-        "卫视": 22,
+        "卫视": 20,
         "其它": 59
       },
-      "bytes": 101871,
-      "sha256": "4bfe115c82923617a7dd1878315eeb113a04af6687b401ca398566363da5d40f",
+      "bytes": 99975,
+      "sha256": "f24c0d740e266999df47799730e1697b130ce2582345fabf73b3bbe02a1f9130",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -972,16 +972,27 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 108,
-        "failed_channels": [],
+        "fetched_channels": 106,
+        "failed_channels": [
+          {
+            "name": "东南卫视",
+            "pid": "849116810",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "海峡卫视",
+            "pid": "849119120",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          }
+        ],
         "failed_categories": [],
-        "fetched_at": "2026-12-01T10:28:48+00:00"
+        "fetched_at": "2026-12-02T10:21:11+00:00"
       }
     }
   },
   "file_count": 8,
   "province_count": 4,
-  "total_channels": 1352,
+  "total_channels": 1350,
   "current_provider_count": 7,
   "retained_provider_count": 0
 }
