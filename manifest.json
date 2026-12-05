@@ -947,12 +947,12 @@
       "selection_policy": "first_success_by_name_upstream_order",
       "invalid_or_non_http_removed": 0,
       "groups": {
-        "央视": 27,
-        "卫视": 20,
+        "央视": 26,
+        "卫视": 21,
         "其它": 59
       },
-      "bytes": 100025,
-      "sha256": "b202d9f7f14fcb829bb7f1df8728e9c48289c5fddfd5b8c99f199c5dc7bc6f22",
+      "bytes": 99988,
+      "sha256": "8cb43e9bbef639b8d7810a77ce334203d9fe716b2c8478259ad92d2a3bae8098",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -975,8 +975,8 @@
         "fetched_channels": 106,
         "failed_channels": [
           {
-            "name": "广东卫视",
-            "pid": "608831231",
+            "name": "CCTV10科教",
+            "pid": "624878405",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
@@ -986,7 +986,7 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-05T15:20:14+00:00"
+        "fetched_at": "2026-12-05T22:33:57+00:00"
       }
     }
   },
