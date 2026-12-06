@@ -932,8 +932,8 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 98,
-      "channels": 98,
+      "input_channels": 106,
+      "channels": 106,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
@@ -941,11 +941,11 @@
       "invalid_or_non_http_removed": 0,
       "groups": {
         "央视": 27,
-        "卫视": 14,
-        "其它": 57
+        "卫视": 20,
+        "其它": 59
       },
-      "bytes": 92524,
-      "sha256": "bf6f33e1b16f958151a85354428279ce41ac29165300673784540efe6cb7f805",
+      "bytes": 99987,
+      "sha256": "59a9d3655e604957cd857419d2945cf7450c31bd3d86b4bffe49d00804f22a85",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -965,33 +965,8 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 98,
+        "fetched_channels": 106,
         "failed_channels": [
-          {
-            "name": "东方卫视",
-            "pid": "651632648",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "广东卫视",
-            "pid": "608831231",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "江西卫视",
-            "pid": "783847495",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "陕西卫视",
-            "pid": "738910838",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "青海卫视",
-            "pid": "947472506",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
           {
             "name": "东南卫视",
             "pid": "849116810",
@@ -1001,31 +976,16 @@
             "name": "海峡卫视",
             "pid": "849119120",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "重庆卫视",
-            "pid": "738910914",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "上视东方影视",
-            "pid": "617290047",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "体育休闲频道",
-            "pid": "626064707",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-06T12:49:18+00:00"
+        "fetched_at": "2026-12-06T16:52:57+00:00"
       }
     }
   },
   "file_count": 8,
   "province_count": 4,
-  "total_channels": 1252,
+  "total_channels": 1260,
   "current_provider_count": 7,
   "retained_provider_count": 0
 }
