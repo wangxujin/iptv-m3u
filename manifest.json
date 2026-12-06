@@ -800,20 +800,20 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 106,
-      "channels": 106,
+      "input_channels": 105,
+      "channels": 105,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
       "selection_policy": "first_success_by_name_upstream_order",
       "invalid_or_non_http_removed": 0,
       "groups": {
-        "央视": 27,
+        "央视": 26,
         "卫视": 20,
         "其它": 59
       },
-      "bytes": 99987,
-      "sha256": "59a9d3655e604957cd857419d2945cf7450c31bd3d86b4bffe49d00804f22a85",
+      "bytes": 99062,
+      "sha256": "c3b19ea3c5cf4777655758178370d9f800ee2d0232c91d73eeba1f246f2d7339",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -833,8 +833,13 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 106,
+        "fetched_channels": 105,
         "failed_channels": [
+          {
+            "name": "CCTV10科教",
+            "pid": "624878405",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
           {
             "name": "东南卫视",
             "pid": "849116810",
@@ -847,13 +852,13 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-06T16:52:57+00:00"
+        "fetched_at": "2026-12-06T22:34:20+00:00"
       }
     }
   },
   "file_count": 7,
   "province_count": 4,
-  "total_channels": 1120,
+  "total_channels": 1119,
   "current_provider_count": 6,
   "retained_provider_count": 0
 }
