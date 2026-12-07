@@ -807,8 +807,8 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 103,
-      "channels": 103,
+      "input_channels": 105,
+      "channels": 105,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
@@ -816,11 +816,11 @@
       "invalid_or_non_http_removed": 0,
       "groups": {
         "央视": 27,
-        "卫视": 19,
-        "其它": 57
+        "卫视": 20,
+        "其它": 58
       },
-      "bytes": 97211,
-      "sha256": "841180eeb4d7b3e4704222affd237e22e8fb4a362e56d3d2929ac97c9449161a",
+      "bytes": 99034,
+      "sha256": "7c035e541027d0dc33abe611d47e53edfb9a3081e84b02437aad11b5544e477e",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -840,16 +840,11 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 103,
+        "fetched_channels": 105,
         "failed_channels": [
           {
             "name": "广东卫视",
             "pid": "608831231",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "东南卫视",
-            "pid": "849116810",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
@@ -858,24 +853,19 @@
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
-            "name": "武术世界",
-            "pid": "958475359",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "南方影视",
-            "pid": "614961829",
+            "name": "上视东方影视",
+            "pid": "617290047",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-07T07:49:58+00:00"
+        "fetched_at": "2026-12-07T14:31:42+00:00"
       }
     }
   },
   "file_count": 7,
   "province_count": 4,
-  "total_channels": 1207,
+  "total_channels": 1209,
   "current_provider_count": 6,
   "retained_provider_count": 0
 }
