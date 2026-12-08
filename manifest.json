@@ -807,8 +807,8 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 104,
-      "channels": 104,
+      "input_channels": 103,
+      "channels": 103,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
@@ -816,11 +816,11 @@
       "invalid_or_non_http_removed": 0,
       "groups": {
         "央视": 27,
-        "卫视": 20,
+        "卫视": 19,
         "其它": 57
       },
-      "bytes": 98114,
-      "sha256": "48be0202a0deb6bf48153cb4980d685ea095f8ca6a3f10046fb3c573af0978af",
+      "bytes": 97214,
+      "sha256": "ae8de3d822df1e321a70871d0f8f66eeb67111992bbb09bb86368decaeb91591",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -840,7 +840,7 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 104,
+        "fetched_channels": 103,
         "failed_channels": [
           {
             "name": "广东卫视",
@@ -853,8 +853,13 @@
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
-            "name": "上视东方影视",
-            "pid": "617290047",
+            "name": "海峡卫视",
+            "pid": "849119120",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "武术世界",
+            "pid": "958475359",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
@@ -864,13 +869,13 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-08T04:45:50+00:00"
+        "fetched_at": "2026-12-08T07:28:16+00:00"
       }
     }
   },
   "file_count": 7,
   "province_count": 4,
-  "total_channels": 1208,
+  "total_channels": 1207,
   "current_provider_count": 6,
   "retained_provider_count": 0
 }
