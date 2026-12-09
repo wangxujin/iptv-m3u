@@ -940,12 +940,12 @@
       "selection_policy": "first_success_by_name_upstream_order",
       "invalid_or_non_http_removed": 0,
       "groups": {
-        "央视": 27,
+        "央视": 26,
         "卫视": 20,
-        "其它": 58
+        "其它": 59
       },
-      "bytes": 99052,
-      "sha256": "0a9a08dbd66fa3d54f0b25200336f2e29edd5aab60abca2e7c1c7f03ce884144",
+      "bytes": 99068,
+      "sha256": "51c92683d520fc67f0e4e38e64c21d95c061600fad0b3939e1afcd2f0e897f75",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -968,23 +968,23 @@
         "fetched_channels": 105,
         "failed_channels": [
           {
-            "name": "海峡卫视",
-            "pid": "849119120",
+            "name": "CCTV10科教",
+            "pid": "624878405",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "东南卫视",
+            "pid": "849116810",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
             "name": "重庆卫视",
             "pid": "738910914",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "体育休闲频道",
-            "pid": "626064707",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-09T17:33:47+00:00"
+        "fetched_at": "2026-12-09T23:10:49+00:00"
       }
     }
   },
