@@ -21861,7 +21861,7 @@
       "records": [
         {
           "name": "CCTV1综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=4e6189fee5a704ac7e9c2d339641383d&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261210071015&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=8.142.213.0&SecurityKey=20261210071015&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f0bffdea125837ef684ff46f537a656c&ddCalcu=cf60v5ba6fyafa7d3e5af16245f8f3478e6f&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=4243756ad4c305da3a79861379d1e137&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261210213049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=8.142.213.0&SecurityKey=20261210213049&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9a34b85c67354d04745dc5eaaa153dbb&ddCalcu=b9bavd3a34y5ba18a5aca6e753c5d45d4074&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV1综合",
@@ -21874,7 +21874,7 @@
         },
         {
           "name": "CCTV2财经",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv2hd/1500/index.m3u8?msisdn=4cd170a856500ed4625a9fe2aef7a6b1&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261210071015&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=39.103.155.149&SecurityKey=20261210071015&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=54b64625a3e28d0333d70f545f6ad4f2&ddCalcu=25f4v4bad6za4a66f2554a53fe0278dd3033&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv2hd/1500/index.m3u8?msisdn=bd6604b0f5fd970e4fac8864b12985e0&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261210213049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=8.142.213.0&SecurityKey=20261210213049&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=306149aa232077645540263e63042d88&ddCalcu=8380vd6a21z44a093a6ae233622007475654&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV2财经",
@@ -21887,7 +21887,7 @@
         },
         {
           "name": "CCTV3综艺",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv3hd/2000/index.m3u8?msisdn=f79b9ad705c757d008143965d511c7de&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261210071015&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=8.142.213.0&SecurityKey=20261210071015&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8b6915bcdd5654d72e31159199f86901&ddCalcu=180bv96a69a81af59b9c1d9d55161534ed27&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv3hd/2000/index.m3u8?msisdn=24a72e38243a025618f8051fc35bc650&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261210213049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=39.103.155.149&SecurityKey=20261210213049&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=80f2c311842078efac11f426a308cee2&ddCalcu=28e0vefac2a8ca0331a1682442f01718ceaf&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV3综艺",
@@ -21900,7 +21900,7 @@
         },
         {
           "name": "CCTV4中文国际",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv4hd/1500/index.m3u8?msisdn=158b5dc03b49d7d070229f4a696fd8fc&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261210071015&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=39.103.155.149&SecurityKey=20261210071015&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e1bc7f58dcb91b5ef6dd626684b14298&ddCalcu=8e91v2ba4cy17abf45886d6c2b69d1db65fe&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv4hd/1500/index.m3u8?msisdn=24a72e38243a025618f8051fc35bc650&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261210213049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=8.142.213.0&SecurityKey=20261210213049&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4de3de9dc1056e1cc2d3c6db6443ceee&ddCalcu=e4edveeac3y3da4e496dbcd160c536de21cc&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV4中文国际",
@@ -21913,7 +21913,7 @@
         },
         {
           "name": "CCTV5体育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=8a8189bb776340e922144d30e84e3435&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261210071015&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261210071015&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5087065ea3e3fb0597cc9b185be73fa4&ddCalcu=45a0vf8a37w70ae6b55e8a13be93cfcb7095&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=1ba794f1d8d2d9bdeb9726aa80bc382d&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261210213049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261210213049&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=54d1fb8f09c68b8e4a9473d1ffb752ca&ddCalcu=a5c4v2da51w7fabbf8ff10d93c76489ba84e&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5体育",
@@ -21926,7 +21926,7 @@
         },
         {
           "name": "CCTV5+体育赛事",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=2db3c02a1c9c539b8722eeb6a467fcb6&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261210071016&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=39.103.155.149&SecurityKey=20261210071016&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=876607f6afacb9a6baea184800e63969&ddCalcu=9867v96a36x60ae70f068a4f8a1cabe9aab6&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=85cb146acd6bc86a7e059c80d6b6cc38&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261210213050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=8.142.213.0&SecurityKey=20261210213050&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c2e32ffce98fbf363c3a5e50996f03f8&ddCalcu=8cf2v3ea03xf2a6f9f9c0e59e85fab3fc336&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5+体育赛事",
@@ -21939,7 +21939,7 @@
         },
         {
           "name": "CCTV6电影",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=24b1790559758220950d3989ebb2279d&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261210071016&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261210071016&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f5b656afdf6e75dad43f04161acd3e73&ddCalcu=3f75veba36bd5ac6aa1f6d1f460ef7354dda&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=fe3dde144986fb64e87985d93a268f67&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261210213050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=8.142.213.0&SecurityKey=20261210213050&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=012106cf90dd248fe571f862caf65c8a&ddCalcu=a081vc2a51b60af6accf29608dfd127458ef&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV6电影",
@@ -21952,7 +21952,7 @@
         },
         {
           "name": "CCTV7国防军事",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv7hd/51/index.m3u8?msisdn=3f27b38696190c588c787c44139e5d84&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261210071016&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=39.103.155.149&SecurityKey=20261210071016&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3b213b0f1cd1b09c85bfbf3fa2733409&ddCalcu=930bv42a31d33a7b20aff13cfdb1fbb0598c&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv7hd/51/index.m3u8?msisdn=21562977620009a9a12039c6590bc0eb&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261210213050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=8.142.213.0&SecurityKey=20261210213050&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7b6fb76332282229cdebf1ef23ccd611&ddCalcu=171bv66adfdcbac73623f3e212f8b2e2d2c9&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV7国防军事",
@@ -21965,7 +21965,7 @@
         },
         {
           "name": "CCTV8电视剧",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=67848f453f956f252b2133d26cf1ac87&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261210071016&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=8.142.213.0&SecurityKey=20261210071016&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=93ec6b69ad58b16b1b75311325f4a488&ddCalcu=8983v4eaacb46afb56293a1d15385b71b61b&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=8012fb263e47693abdea2762bd5fa6f4&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261210213050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=8.142.213.0&SecurityKey=20261210213050&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=182ede176a15cbbef0e3d566673b0f63&ddCalcu=3168vf2a0ebbda3e7167666a51d53ceb0bfe&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV8电视剧",
@@ -21978,7 +21978,7 @@
         },
         {
           "name": "CCTV9纪录",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv9hd/51/index.m3u8?msisdn=bc759212554da22a1d5fbed6bb10ea75&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261210071017&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=39.103.155.149&SecurityKey=20261210071017&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1a353b19044ab719566e55ea56987be7&ddCalcu=71eavb3a75d83a9b6159a0e4545aeb676159&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv9hd/51/index.m3u8?msisdn=746d23abfbbe6d03d5ddd2dd20241467&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261210213050&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=8.142.213.0&SecurityKey=20261210213050&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9d0d663d852b6c5fbe269640af8552ee&ddCalcu=e9edv20a5dd56a86f3ad0845629b662ce5bf&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV9纪录",
@@ -21990,8 +21990,21 @@
           }
         },
         {
+          "name": "CCTV10科教",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=738175aee8e100dee32f98e479ab0be3&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261210213052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=39.103.155.149&SecurityKey=20261210213052&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=130418c88acff6bc1af639541b704912&ddCalcu=2113v90a44y01a78bc18485a9c3f6ff6ab1c&sv=10004&ct=android",
+          "options": [],
+          "attrs": {
+            "tvg-id": "CCTV10科教",
+            "tvg-name": "CCTV10科教",
+            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/874/202204010054_1626677767922_H32_1080.webp",
+            "group-title": "央视",
+            "catchup": "append",
+            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
+          }
+        },
+        {
           "name": "CCTV11戏曲",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cctv11hd/51/20200103/index.m3u8?msisdn=5428a5b7b9932e4edd594c9c4325c7a0&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261210071018&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=8.142.213.0&SecurityKey=20261210071018&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c31e085bcf871fbfb614b5c1ee454144&ddCalcu=4c43v11a4ez50a48e5eb1ccf58b7411f6bbf&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cctv11hd/51/20200103/index.m3u8?msisdn=1abae8611afedce82b778dd13480d845&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261210213052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=8.142.213.0&SecurityKey=20261210213052&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=56e080368dd5e7f3fdda670429cf77cc&ddCalcu=c5c6v7ea70zf8ac09326480d7d65aed7dff3&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV11戏曲",
@@ -22004,7 +22017,7 @@
         },
         {
           "name": "CCTV12社会与法",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv12hd/51/index.m3u8?msisdn=960ce75e686baca3c35a663b11f7d81c&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261210071018&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=39.103.155.149&SecurityKey=20261210071018&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5e3927e3ddc0762f21b8526a54f2d562&ddCalcu=256ev53ad9d22af74e53ad6d2c5087b6122f&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv12hd/51/index.m3u8?msisdn=10b31170a01a271aa5a13e29887e3287&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261210213052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=8.142.213.0&SecurityKey=20261210213052&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d865e8c3edc0d82293faaece8823b3ff&ddCalcu=fdf8v36ab5d3ea288c83eecdeca0adf83292&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV12社会与法",
@@ -22017,7 +22030,7 @@
         },
         {
           "name": "CCTV13新闻",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctv13/2000/index.m3u8?msisdn=c4624a8f6a23f414bfe083cc1a5a8de3&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261210071018&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=39.103.155.149&SecurityKey=20261210071018&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ac7c86fba13418f29a179bfa1a397510&ddCalcu=0a1cv57a7cy98a36af1baaf1b3947118af92&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctv13/2000/index.m3u8?msisdn=a7b2af0bbe88f8178655a785911df68a&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261210213052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=8.142.213.0&SecurityKey=20261210213052&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=348446d70d905b58cb4538f65d46bcf8&ddCalcu=83f4vc8ab4y64a46dd5760fd8930554bb5c8&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV13新闻",
@@ -22030,7 +22043,7 @@
         },
         {
           "name": "CCTV14少儿",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv14hd/2000/index.m3u8?msisdn=099c50868d6bc667c25b22147a4e5e15&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261210071018&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=39.103.155.149&SecurityKey=20261210071018&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=36b4b0831194fc80ac9e7ea052ca308e&ddCalcu=e386v0ba34yabac0285301a1e974ef9cc8a0&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv14hd/2000/index.m3u8?msisdn=5f3cabd3d879d664cb108b65a29e39ac&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261210213052&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=8.142.213.0&SecurityKey=20261210213052&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=391e88ed78e5a11465b0f7834625cf8d&ddCalcu=d389vf1acey58a286e4d37887ef50ab15164&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV14少儿",
@@ -22043,7 +22056,7 @@
         },
         {
           "name": "CCTV15音乐",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=c2da9c00bcb43b7ddc0abab070e34a8b&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261210071019&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=39.103.155.149&SecurityKey=20261210071019&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=19665341fefe14c6dbaf3b487367bb5d&ddCalcu=d159vb6ab6a75a6334718f4ebf3ef1a4bcd6&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=29fac2ad3d0faf6de895b2458c8c3a63&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261210213053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=8.142.213.0&SecurityKey=20261210213053&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=29d5ab974c13585c2475c83744ba28d7&ddCalcu=72d9v8da25aaaabb4947743c81c35578452c&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV15音乐",
@@ -22056,7 +22069,7 @@
         },
         {
           "name": "CCTV17农业农村",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv17hd/51/index.m3u8?msisdn=64c577929d1fe05d298176438f366369&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261210071019&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=39.103.155.149&SecurityKey=20261210071019&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d12a3bd430b6cf972224bdb5e0d16277&ddCalcu=7d71v22a6aa13adb0de453b0dbb64c2f2927&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv17hd/51/index.m3u8?msisdn=f21f9c84f955751be33b4ce21a230eac&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261210213053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=39.103.155.149&SecurityKey=20261210213053&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cf351b84391d95585af1c0a3679bceb9&ddCalcu=9cbfve3ac5ab1a9b786433a901cd19f5a558&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV17农业农村",
@@ -22069,7 +22082,7 @@
         },
         {
           "name": "CCTV4欧洲",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4ouhd/51/index.m3u8?msisdn=0684b775f30e7bfef509c573c76b607b&mdspid=&spid=699004&netType=0&sid=2200179315&pid=2028597139&timestamp=20261210071019&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807419&ParentNodeID=-99&assertID=2200179315&client_ip=39.103.155.149&SecurityKey=20261210071019&promotionId=&mvid=2200179315&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dd227ae217aba9936c3459bd3b10ad68&ddCalcu=8d6dvd2aa2y07a1abe32d1b79a5b4a39c963&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4ouhd/51/index.m3u8?msisdn=2a5f1fec11ec6e0515e743fa30ce0a37&mdspid=&spid=699004&netType=0&sid=2200179315&pid=2028597139&timestamp=20261210213053&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807419&ParentNodeID=-99&assertID=2200179315&client_ip=39.103.155.149&SecurityKey=20261210213053&promotionId=&mvid=2200179315&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5f788ebf6e329ec605ce7dc8e3aa6251&ddCalcu=155fv27a68ya8aae3bef86ced372e9ce5c06&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV4欧洲",
@@ -22082,7 +22095,7 @@
         },
         {
           "name": "CCTV4美洲",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4meihd/51/index.m3u8?msisdn=71bfe96689f644c1181bdb8eb370b4ec&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261210071019&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=39.103.155.149&SecurityKey=20261210071019&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=092dac39b45d50da2bafbdbcb6ee1988&ddCalcu=8089v92a1dyeaaec63b9cbb4d5bdf5a0bd2a&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4meihd/51/index.m3u8?msisdn=a8ae8bb93fee2e19058a05deaa8c9b42&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261210213054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=39.103.155.149&SecurityKey=20261210213054&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1c43958f9bd4e05b249610556b65be59&ddCalcu=915cve4ab3y59a65b86f595b0d146e90452b&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV4美洲",
@@ -22095,7 +22108,7 @@
         },
         {
           "name": "CGTN外语纪录",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=39930832ab653255440bfeef8322522e&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261210071020&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=8.142.213.0&SecurityKey=20261210071020&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4751d856f59f3447a6953e12a3c886ff&ddCalcu=f4f7v65a81y8dac835a62f15e93f539464a7&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=89d997d3b6a09fa1b6b0ef56b6b30d0f&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261210213054&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=39.103.155.149&SecurityKey=20261210213054&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=65f0584313c6f9b3f8314ef08f268fea&ddCalcu=a6e5vffa80y65a28f48301f3ec461f398bf3&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CGTN外语纪录",
@@ -22108,7 +22121,7 @@
         },
         {
           "name": "CGTN阿拉伯语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=cc9c8401f664f9d93140b3ccc2e00510&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261210071020&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=8.142.213.0&SecurityKey=20261210071020&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=78ed286bb1daefa296db1d3310aae97a&ddCalcu=a778v9eaedba2aa8061b3b31dd1abedf6a92&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=f4c7129f9707b8ed569b96271daa0726&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261210213055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=8.142.213.0&SecurityKey=20261210213055&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2c3dd98b22ddd6e797420b1ffea2c59d&ddCalcu=d29cv53acdb2daa9e8fbf212bd0d2d467e97&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CGTN阿拉伯语",
@@ -22121,7 +22134,7 @@
         },
         {
           "name": "CGTN西班牙语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=004ed825cfe10bbac11f796a6fba88c0&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261210071020&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=39.103.155.149&SecurityKey=20261210071020&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1ecb3676740ae6afa4e72c95fb802983&ddCalcu=318ev9ca2by03a86b7f65794c02a7ee64aaf&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=b92c167bbec951494d200f0eea1a54a4&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261210213055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=8.142.213.0&SecurityKey=20261210213055&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c30be114a996638ee4eb5b47511300fe&ddCalcu=ecf3v00a0by3ea1111547a49b956b6e348ee&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CGTN西班牙语",
@@ -22134,7 +22147,7 @@
         },
         {
           "name": "CGTN法语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=aab9f43df08fc9a03c3d271f839b88ea&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261210071021&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=39.103.155.149&SecurityKey=20261210071021&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=38a75f0f6b2a3838ae84222b50e34d63&ddCalcu=3368vdaa47y35aef005fb62b222a4388e3a8&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=5de8ac60e5889bdecfe9fb37d43b3844&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261210213055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=39.103.155.149&SecurityKey=20261210213055&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4bd29fe06082435236e6dd2f4f9eab2e&ddCalcu=e42bvbdaa2ye9a9ffe40f620d8d264e36532&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CGTN法语",
@@ -22147,7 +22160,7 @@
         },
         {
           "name": "CGTN俄语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=2570202ffa50c7a8aa2ba8e571e0779c&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261210071022&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=39.103.155.149&SecurityKey=20261210071022&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=396b1d238fa7462566be891e2fee36bc&ddCalcu=c3b9v66a3bye1aedf223e81f9a87e4b66265&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=f0121f7c9b548c7210286e88512adb5b&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261210213055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=39.103.155.149&SecurityKey=20261210213055&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1d5da89f462c0b1cae762dc984098d08&ddCalcu=810dvd5a8dy9aa08498f94c6d22c607be1ac&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CGTN俄语",
@@ -22160,7 +22173,7 @@
         },
         {
           "name": "老故事",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=f354c6cf9f5ee220312fa249e175f228&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261210071022&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=8.142.213.0&SecurityKey=20261210071022&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=78cdf496c70447d2a4cf7aa42ab943fb&ddCalcu=b7f8v3ca4dl9fab4a9264ca7a074f4c74da2&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=29ba02b70d75e102de0f4a4d207607f4&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261210213055&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=8.142.213.0&SecurityKey=20261210213055&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1968d7fb9689cabf7e1faf0d0403fa19&ddCalcu=9119va6af8l3da074f0bd906f8a9fc1aeb7f&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "老故事",
@@ -22173,7 +22186,7 @@
         },
         {
           "name": "发现之旅",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r3/cnr/faxianzhilv/2000/index.m3u8?msisdn=e819cc56e7a5400b3b1748e9e108eedd&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261210071022&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=39.103.155.149&SecurityKey=20261210071022&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0c737faa7915a6edb511faf46717667b&ddCalcu=b07cv67a63l77a1f7a6a47f9a1f51a165ebd&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r3/cnr/faxianzhilv/2000/index.m3u8?msisdn=1ab142ce011479dc90445b6f192e0858&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261210213056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=8.142.213.0&SecurityKey=20261210213056&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0f9d427a324651e9aae6d052e985a114&ddCalcu=401fv19aadl54a8297ea235204d665e1aea9&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "发现之旅",
@@ -22186,7 +22199,7 @@
         },
         {
           "name": "CGTN",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctvnews/1000/index.m3u8?msisdn=5f792b518cd67d2a79956f39c0998471&mdspid=&spid=699004&netType=0&sid=2202196407&pid=2028597139&timestamp=20261210071022&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609017205&ParentNodeID=-99&assertID=2202196407&client_ip=39.103.155.149&SecurityKey=20261210071022&promotionId=&mvid=2202196407&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=551fcd7da3019e2a15e604b9e23960f6&ddCalcu=65f5v01a6fa9ca3d27ed9ab3400169ee521a&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctvnews/1000/index.m3u8?msisdn=1744ae2988ec44bec08e81974d8c811a&mdspid=&spid=699004&netType=0&sid=2202196407&pid=2028597139&timestamp=20261210213056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609017205&ParentNodeID=-99&assertID=2202196407&client_ip=8.142.213.0&SecurityKey=20261210213056&promotionId=&mvid=2202196407&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=54fe8b2fc06f64c515a61b3510f9e9f8&ddCalcu=85f4v9faeea98afb021f5c30b61f66a45c15&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CGTN",
@@ -22199,7 +22212,7 @@
         },
         {
           "name": "东方卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=228c20f2bcfd06a0161dda1669b2f85a&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261210071023&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=39.103.155.149&SecurityKey=20261210071023&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c1ad45c081b82b02777a4aad47976409&ddCalcu=9c01v4aa6dw74a957c40d8a1ab48a27b7072&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=7d7f3e7a02e89c4cb3240eb8137fea42&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261210213057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261210213057&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7b1b79a4302b0a239385c9be308dd87e&ddCalcu=e77bv81adbwd7a890a34e3b092cb508a3293&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "东方卫视",
@@ -22212,7 +22225,7 @@
         },
         {
           "name": "江苏卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=58de150091efda6dab795d37998bc64e&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261210071023&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=8.142.213.0&SecurityKey=20261210071023&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8f411cf5b08aef1dd9b215ff2a528e58&ddCalcu=885fve4a81b21a5caf25fbf0581a2ebf91dd&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=98a509aec8aff1f2d3ac107b4935c51e&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261210213056&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261210213056&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=780e6c82f7e005f7e781c98c10aa7d55&ddCalcu=5758vd0a7eba6aac0812cf879ec010857fe7&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "江苏卫视",
@@ -22225,7 +22238,7 @@
         },
         {
           "name": "广东卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=cc27fab227b22d01d7435a329b11ce8d&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261210071023&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261210071023&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1234e3900b9e7bee3e7a23e5a0fe94e2&ddCalcu=21e2v43a94aeeaf309a050eb392ea77bee3e&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=c519616de892acdffa0c3396c41e3b23&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261210213057&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=8.142.213.0&SecurityKey=20261210213057&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0e604fec1285b2bf710f24a7de4669c7&ddCalcu=70cev96a60a64a4feedc71a24825fb021b7f&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "广东卫视",
@@ -22238,7 +22251,7 @@
         },
         {
           "name": "北京卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=b136d46292748821b0eb451bcc818af3&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261210071023&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261210071023&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fa8261186de8b4501a0d63e3ce9c6e25&ddCalcu=5f2ave8a62wc6a91e1c836ed3e68db04a510&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=fddee7c7b44ac32fda60186d372265d8&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261210213058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261210213058&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=218bc9167d18c6854ff0ce49eb338052&ddCalcu=2251v08a8bw3ca39b1e6974de1c80cf6f845&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "北京卫视",
@@ -22251,7 +22264,7 @@
         },
         {
           "name": "辽宁卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=fda3cae0bd95b0dfa78d267c0a608503&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261210071024&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261210071024&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fddbb15b44101e1498ce0b9e2f522365&ddCalcu=5f6dv3da2bx2ba51f52be494b100e1ce8194&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=4a2f47ea7bb5ffa3b4c0e0fc11637428&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261210213058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=39.103.155.149&SecurityKey=20261210213058&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=88830e59cb92aaca246b22bbaa70d7c1&ddCalcu=18c8v78ad3x00a7ea5a9bcbb2922ba6a4c2a&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "辽宁卫视",
@@ -22264,7 +22277,7 @@
         },
         {
           "name": "河北卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=7fae9427bc0ac477a5919c883b7a3cbc&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261210071024&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261210071024&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6db59bd52a78454607d8d30a187fc328&ddCalcu=862dv3bac5cf9a7b8d15a20a37d884d57406&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=2fe9442226d7a128348f0babb9b28dfe&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261210213058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261210213058&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bb9fbf6c8e8902fbfe51226ce0149314&ddCalcu=4b1bv39a9fc4ba1f06ecc86e28291052effb&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "河北卫视",
@@ -22277,7 +22290,7 @@
         },
         {
           "name": "江西卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=291bf036c6b4849ac6fed9c2196088a1&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261210071024&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261210071024&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=069a127bd9003ff7d1adc0c497c57069&ddCalcu=9066v09a7ay51ac2779b4dc900c0d3af1fd7&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=f629ddcb325c7faedefe6d97e2dc6c6e&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261210213058&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=39.103.155.149&SecurityKey=20261210213058&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=35e11b88a98d3c2a353494e2c9cf6d7b&ddCalcu=b375vdea61yf1acb98c82ae9489d433c523a&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "江西卫视",
@@ -22290,7 +22303,7 @@
         },
         {
           "name": "河南卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=02b893fa116e737fb2673b394db901b7&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261210071025&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261210071025&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=40976d42c94c836c9ababd7761d90c73&ddCalcu=3470vc9a07a96add14627c79d4bca8b3a69c&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=4103de9fa990fa61e6882b74154f13f4&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261210213059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=39.103.155.149&SecurityKey=20261210213059&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=efd78bc5695683b339415af078aa2e97&ddCalcu=7e9fveda27aa8aab8c7506f9a55618439b33&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "河南卫视",
@@ -22303,7 +22316,7 @@
         },
         {
           "name": "陕西卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=4c25e9becf65b588c1d8a49e59a959f6&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261210071026&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=39.103.155.149&SecurityKey=20261210071026&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=76af8c631ff0edfe85d951278ebb236f&ddCalcu=f766v3aa2fkb8abce683712f1f509edd5f8e&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=3924e478366870c770c4415d4e8a809e&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261210213059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261210213059&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1a9fb8752156fde7c1f121f3022f9526&ddCalcu=612av59a9fkfba28270532f115261ffd1ec7&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "陕西卫视",
@@ -22316,7 +22329,7 @@
         },
         {
           "name": "大湾区卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=b7ef03ec144fe3fc4e2ac7b16af16067&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261210071026&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=39.103.155.149&SecurityKey=20261210071026&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=081769b0f772b9a22ce7cd4771ca71ec&ddCalcu=c0e8v11a77wa6ac91b707f47d7c27be9ca22&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=7a8218f7962e07ef07083cbf7c484075&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261210213059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=39.103.155.149&SecurityKey=20261210213059&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e300ebb23bc11e213a6a1f90c22ab7d3&ddCalcu=3ed3v70ab0waea2b2bc2039bfc11a16ea231&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "大湾区卫视",
@@ -22329,7 +22342,7 @@
         },
         {
           "name": "湖北卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=7a1ca21809baf72f2a27dc61c0e977d2&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261210071026&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261210071026&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=45a0efb308f9f5d7221913f3ba9483d2&ddCalcu=24d5v3aa80y4ea9fabb330f83f199f152d27&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=0102f18445cf4dabc7909380f0c7dd21&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261210213059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261210213059&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c034735f4623f383da5bc7f9d7463aa3&ddCalcu=3ca0va3a34y67a4375df94f672c3bf53a8d3&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "湖北卫视",
@@ -22342,7 +22355,7 @@
         },
         {
           "name": "吉林卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=a9658e3b2ad5fef6201f38b3fd6db0d4&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261210071026&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261210071026&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b4a1708a23290409ec9cfabcfcaf10ad&ddCalcu=dba4v0aa11zf7aa0c8fac2b3a2f9c094c0e9&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=54e48d2f2b13860e302138a20d8806e9&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261210213059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261210213059&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d7fbc2ea06a05026d006506213760103&ddCalcu=3d07v1fa0bz6ca723e1a20660a50650002d6&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "吉林卫视",
@@ -22355,7 +22368,7 @@
         },
         {
           "name": "青海卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=2997b51f9ef01a5131cd417f8f8250e9&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261210071027&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261210071027&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c86c06de36b22d06681850c772015c6b&ddCalcu=bc68vc6a5cz10a062d7e73c60b52821d8066&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=118852447781216ce844be6cdb616f80&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261210213100&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261210213100&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9c2804f9fa5e42f11f6f8c07b5385b08&ddCalcu=890cvb2a58z80a345fb97f0ac58ef462ff11&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "青海卫视",
@@ -22367,8 +22380,21 @@
           }
         },
         {
+          "name": "东南卫视",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/dongnanws/51/20230724/index.m3u8?msisdn=eb330d9446b4a41f9d244e4295ff1fc9&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261210213101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=39.103.155.149&SecurityKey=20261210213101&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f15e5459fab9ad387cd1ce0b226a72f2&ddCalcu=2ff1v25a7eka5a642529bf0aebc91addc378&sv=10004&ct=android",
+          "options": [],
+          "attrs": {
+            "tvg-id": "东南卫视",
+            "tvg-name": "东南卫视",
+            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/182/202507151427_1744624877917_H32_1080.webp",
+            "group-title": "卫视",
+            "catchup": "append",
+            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
+          }
+        },
+        {
           "name": "海南卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=c2acde43ce419df7cdd15a422b949ab6&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261210071027&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261210071027&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6a37c9f7a3093ab4c6cb40f9e9216c79&ddCalcu=967avc3a67z1ca299fe79af30049b3ca6bc4&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=4c47c0d4f4b8ac77319665d5e53c6fb2&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261210213101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=39.103.155.149&SecurityKey=20261210213101&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=23daadefacae9d853cc859fee8c37eda&ddCalcu=a2d3veda7az3aacd8eefeafc9a5e89cdc835&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "海南卫视",
@@ -22381,7 +22407,7 @@
         },
         {
           "name": "海峡卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/haixiaws/51/20230724/index.m3u8?msisdn=19aad767182c922ce6ff05264daa8f9e&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261210071027&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=39.103.155.149&SecurityKey=20261210071027&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6220acc29213e52cb82b0b1aa27b135d&ddCalcu=d652v32a10dbaa7c2ca2a912b103be2582bc&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/haixiaws/51/20230724/index.m3u8?msisdn=e5f6829441389941b20895f487c197b0&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261210213101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=39.103.155.149&SecurityKey=20261210213101&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2d6179ea0d6dda56105f804f21fe6347&ddCalcu=724dv36a61de7af91e2af04d068dfd5a0516&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "海峡卫视",
@@ -22394,7 +22420,7 @@
         },
         {
           "name": "中国农林卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zgnlws/51/20250804/index.m3u8?msisdn=73cd31a8f38cae4f93522cf1d1b9fa6e&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261210071028&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=39.103.155.149&SecurityKey=20261210071028&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fc0dd0f96641a2d1d42907ec9e23f06c&ddCalcu=cf6cv00afdk3da20ef99c6e674019a224dd1&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zgnlws/51/20250804/index.m3u8?msisdn=d458aaa43efb1448e1c479923b628e1c&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261210213101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=39.103.155.149&SecurityKey=20261210213101&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c787757718654a49f38051f754fb8e4c&ddCalcu=cc47ve8a87kb7af5475771f81655048a34f9&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "中国农林卫视",
@@ -22407,7 +22433,7 @@
         },
         {
           "name": "兵团卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=d980bd800d68decce953d69792474f11&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261210071028&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=39.103.155.149&SecurityKey=20261210071028&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bb09cff9927a9a63f28405048e83599e&ddCalcu=eb9bv90a59d3ca8fef894902570a498a26f3&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=1bc27b691888398dd4a6088f334376b2&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261210213101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=39.103.155.149&SecurityKey=20261210213101&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6a09336f95116c28748f0d8001b4e6c5&ddCalcu=56cav60ae9d43ab3160f0985d101f68c4278&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "兵团卫视",
@@ -22420,7 +22446,7 @@
         },
         {
           "name": "宁夏卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=ad930aa704cace6a3c8a0d6d3741032d&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261210071029&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=8.142.213.0&SecurityKey=20261210071029&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=51fc86e23131be6ab01f93497113e847&ddCalcu=7541v8faecz38a161e7293413391fb1e06ba&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=4758cf6f4553fb3ed017b263b60e6082&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261210213102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261210213102&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=567b676904a965daa1ada4675bd4d4e6&ddCalcu=65e6v47adbz46ad7b65970644aa9d6a51daa&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "宁夏卫视",
@@ -22432,8 +22458,21 @@
           }
         },
         {
+          "name": "重庆卫视",
+          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=a76a55883714172d0d98ac7886e59d0d&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261210213102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=8.142.213.0&SecurityKey=20261210213102&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3eae30e890497feba2188d6a3bd80f1c&ddCalcu=c31evfaa0el83ad0be38a960d489871f2eab&sv=10004&ct=android",
+          "options": [],
+          "attrs": {
+            "tvg-id": "重庆卫视",
+            "tvg-name": "重庆卫视",
+            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/305/202512021827_1658131240998_H32_1080.webp",
+            "group-title": "卫视",
+            "catchup": "append",
+            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
+          }
+        },
+        {
           "name": "三沙卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=3eec3afc9c5cd261d04139c19d89bd84&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261210071030&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261210071030&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=435bfd5ce35a701a07dddf80da46d5f3&ddCalcu=34f3v55adbx6fa4da5dc0e83f5dad7d0710a&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=16b17149dcc72d5afef8582eac03c405&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261210213102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261210213102&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f4443058fe401c058344ffdc2c3c09a1&ddCalcu=1fa4v94a04xc3a30c528cfdef4f0414c3085&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "三沙卫视",
@@ -22446,7 +22485,7 @@
         },
         {
           "name": "黑龙江卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=fa4cd2e9ca40dcb5ca535cf7b94d8081&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261210071030&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261210071030&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=40e70fe2c809545d20038cf0359a35f3&ddCalcu=34f0v5ea37la0a9f5e320cf8c0893504052d&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=4a361d8799c14a921df9adf59d44ff38&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261210213102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=39.103.155.149&SecurityKey=20261210213102&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=891873642f3d11bf623292285bea534c&ddCalcu=c849v31a58la7ae3b654822f239d21312b6f&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "黑龙江卫视",
@@ -22459,7 +22498,7 @@
         },
         {
           "name": "上视新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/dfl/xinwenzonghehd/1200/index.m3u8?msisdn=197bee61131dff60b987043296bd1751&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261210071030&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=39.103.155.149&SecurityKey=20261210071030&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6b41e3bf1328d3b81f576844dbc02ea9&ddCalcu=96abve4a21w0eac3bbdf414382687d53fb18&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/dfl/xinwenzonghehd/1200/index.m3u8?msisdn=5a0fc665a1c0c6282f56122f88557749&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261210213103&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=39.103.155.149&SecurityKey=20261210213103&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e29477c543a03bb5bbe85aecd0cc316b&ddCalcu=be62v19a34wc7ac70cd5c4e3aa5083ebbbb5&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "上视新闻综合",
@@ -22471,21 +22510,8 @@
           }
         },
         {
-          "name": "上视东方影视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dianshijuhd/1200/index.m3u8?msisdn=615e1f97c5b099206ae91d815c0f45e8&mdspid=&spid=699212&netType=0&sid=5500002274&pid=2028597139&timestamp=20261210071031&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=617290047&ParentNodeID=-99&assertID=5500002274&client_ip=8.142.213.0&SecurityKey=20261210071031&promotionId=&mvid=5100001715&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=06b82b1b9f36c1927f32a0ff745d1df8&ddCalcu=80f6vdba18cd2a5b417bf9ff03a62c31f972&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "上视东方影视",
-            "tvg-name": "上视东方影视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/002/274/202105271333_5100001715_2_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
           "name": "上海第一财经",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=042e9e9ebba9bccbb8358de2689d36de&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261210071031&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=39.103.155.149&SecurityKey=20261210071031&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b7d054bfa01e3f424f0252eff70239b1&ddCalcu=1bb7v9da30l25a047bfffae0215e230ff442&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=eca4148cc71dc2e6aff0d03189a21cd1&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261210213104&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=39.103.155.149&SecurityKey=20261210213104&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7721516b60d6a981c4627fa5450328c3&ddCalcu=37c7v82a21l35a01564b56a0fd762a6948c1&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "上海第一财经",
@@ -22498,7 +22524,7 @@
         },
         {
           "name": "南京新闻综合频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=85def4cd5259f123bc2a167f5821a425&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261210071031&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=8.142.213.0&SecurityKey=20261210071031&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=135edcc1a3b61aad5ec9db37f9c716b1&ddCalcu=11b3v65a1ec7dacc9cf17a33bbd691caea5d&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=8c70f96d9e8c156be2265c2e78637fb3&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261210213104&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=8.142.213.0&SecurityKey=20261210213104&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=adb8f669226ce5c85cc2ef9aab7c9118&ddCalcu=8a1dv1ba98ccfa76b6a9a292f6ec2ec5cc58&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "南京新闻综合频道",
@@ -22511,7 +22537,7 @@
         },
         {
           "name": "南京教科频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingkj/50/20230719/index.m3u8?msisdn=1ab65266a7deb2344e9df8257ef7008a&mdspid=&spid=699067&netType=0&sid=5910021865&pid=2028597139&timestamp=20261210071032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838153729&ParentNodeID=-99&assertID=5910021865&client_ip=8.142.213.0&SecurityKey=20261210071032&promotionId=&mvid=5900006205&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ce99489123d9f0d292cfbf7d5f1f1fed&ddCalcu=dceevf9a19xf4a18f951d273fdb9ffc02d92&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingkj/50/20230719/index.m3u8?msisdn=8489ffaa669276928a9a45b27229dbac&mdspid=&spid=699067&netType=0&sid=5910021865&pid=2028597139&timestamp=20261210213104&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838153729&ParentNodeID=-99&assertID=5910021865&client_ip=8.142.213.0&SecurityKey=20261210213104&promotionId=&mvid=5900006205&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d264497ea611e80d5b5fdf1db314e52a&ddCalcu=ad22v56ae4x44a1937beda16f1d1fe58b05d&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "南京教科频道",
@@ -22524,7 +22550,7 @@
         },
         {
           "name": "南京十八频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingsb/50/20230719/index.m3u8?msisdn=770a957b97fcdff410f99e93be31fee6&mdspid=&spid=699067&netType=0&sid=5910021864&pid=2028597139&timestamp=20261210071032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838151753&ParentNodeID=-99&assertID=5910021864&client_ip=39.103.155.149&SecurityKey=20261210071032&promotionId=&mvid=5900006207&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dc3d947e6300f99d0cf3503f64f84a26&ddCalcu=6d2cva3a4dx89af4476ef63300503ff9c90d&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingsb/50/20230719/index.m3u8?msisdn=a3339aad96eadda79bb56a9a1d949621&mdspid=&spid=699067&netType=0&sid=5910021864&pid=2028597139&timestamp=20261210213104&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838151753&ParentNodeID=-99&assertID=5910021864&client_ip=39.103.155.149&SecurityKey=20261210213104&promotionId=&mvid=5900006207&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3eb802c3b551d2d67ec0e28411ba3465&ddCalcu=536ev4ba38xa0ab21c134b8525e10dc2ed76&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "南京十八频道",
@@ -22537,7 +22563,7 @@
         },
         {
           "name": "体育休闲频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=d4b85148ab7b0ee123b6681ae7fcd5ed&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261210071032&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=39.103.155.149&SecurityKey=20261210071032&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9280d504cfba6c589c1612de4c018cad&ddCalcu=d9a2vc8a80x1da05c044ecdf2b1a661cc598&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=541ba37afff552be1123b7164ddc002c&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261210213105&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=39.103.155.149&SecurityKey=20261210213105&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3be6ba42958ce957cee69bb683d0cc42&ddCalcu=234bvceac6x0bada348269b5b89c6ee9e5c7&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "体育休闲频道",
@@ -22550,7 +22576,7 @@
         },
         {
           "name": "江苏城市频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=997267898309c256f5b3daca080fb41e&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261210071033&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=39.103.155.149&SecurityKey=20261210071033&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e6138d5c19d4da683ba33dda596be5c1&ddCalcu=1ec6v51ae3xb8a6d955ca1d9dd343daab638&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=b59da1b66bb97fc6e65110d1af2af148&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261210213106&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=8.142.213.0&SecurityKey=20261210213106&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e7be90b2de605324359ca7e5d8e1bc2f&ddCalcu=fe27vcbabex19ae08bd25dee76a0c5935234&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "江苏城市频道",
@@ -22563,7 +22589,7 @@
         },
         {
           "name": "江苏国际",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=d25a11079d64fdd0d4b6fcb2fa35ee0c&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20261210071034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=8.142.213.0&SecurityKey=20261210071034&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8407a4ee469434ad7b3ee83eef4c5881&ddCalcu=1884v80a57wcaa44feeee43689e4e334ba7d&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=0ec52713353caa748bef7694f2406f0d&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20261210213106&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=8.142.213.0&SecurityKey=20261210213106&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a90f6ffeeecc38dc04dbdd9e5e2c824b&ddCalcu=ba49v20a8fwc6a2fef5eee9edcdcb3d84d0c&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "江苏国际",
@@ -22576,7 +22602,7 @@
         },
         {
           "name": "江苏教育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=389400eb21ad9404c949371af41bdddc&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261210071034&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=39.103.155.149&SecurityKey=20261210071034&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cb9c0966da770537370dfe0aeb2c81a3&ddCalcu=3cabv19a8cbc0a29b6e6ad0ae7f7d0057337&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=b70d6404638647561d56aaf9efd6b3fb&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261210213106&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=8.142.213.0&SecurityKey=20261210213106&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=af16809dc91787bbeb77827fc31b059c&ddCalcu=ca9fv51a06bb8a1039cdfc7921877877bbeb&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "江苏教育",
@@ -22589,7 +22615,7 @@
         },
         {
           "name": "江苏影视频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=1be65185c795231b3d2afda663faf1ac&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261210071035&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=8.142.213.0&SecurityKey=20261210071035&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a4fa31d8b9fb2007e3b86fad2ef5ebba&ddCalcu=aab4vbfaeaw53af1ed28dba9ff6b82b030e7&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=d7fefb580c4f966c32c4320204bb376f&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261210213106&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=39.103.155.149&SecurityKey=20261210213106&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=407e8e295d3638183cbbef735be4158b&ddCalcu=b480v57a1ew48aeeb259357df3e6b3b8c138&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "江苏影视频道",
@@ -22602,7 +22628,7 @@
         },
         {
           "name": "江苏综艺频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jszongyi/600/index.m3u8?msisdn=f3ce537f635b88198f58d1966a064414&mdspid=&spid=699067&netType=0&sid=5500260513&pid=2028597139&timestamp=20261210071035&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626065193&ParentNodeID=-99&assertID=5500260513&client_ip=39.103.155.149&SecurityKey=20261210071035&promotionId=&mvid=5100186420&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=788b2743a6749b33a7bc01f2c53d82d2&ddCalcu=27d8v28a8bdd2a3754c32af61704c9bb73a3&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jszongyi/600/index.m3u8?msisdn=6edef19bc93d5ea4986ce86ea90d1a72&mdspid=&spid=699067&netType=0&sid=5500260513&pid=2028597139&timestamp=20261210213107&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626065193&ParentNodeID=-99&assertID=5500260513&client_ip=8.142.213.0&SecurityKey=20261210213107&promotionId=&mvid=5100186420&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4b21f04e800321b98459367f95e5fcb8&ddCalcu=84bbvc2af1d5fae0549ef870603392514b89&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "江苏综艺频道",
@@ -22615,7 +22641,7 @@
         },
         {
           "name": "公共新闻频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=bea345d577091e9666c67bb7ff8e2358&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261210071035&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=39.103.155.149&SecurityKey=20261210071035&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4ed4c0521ecead758f6fa6d3551adbac&ddCalcu=c4aevbdad4waca10555231de6caefa6df785&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=fd3a0f281905f537cbc324d09241d0e0&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261210213107&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=39.103.155.149&SecurityKey=20261210213107&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=195ad2666f1d9993e162018d0914b025&ddCalcu=5129v05abaw4da129606d68f110d296919e3&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "公共新闻频道",
@@ -22628,7 +22654,7 @@
         },
         {
           "name": "盐城新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ycxwzh/51/20250604/index.m3u8?msisdn=dffaa058ed527fbf15e1856c2a313ebf&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261210071036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=8.142.213.0&SecurityKey=20261210071036&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0d27ef447ac266a14332d5e3dea8f395&ddCalcu=509dv32af7k8eaafe4d437ea5cd226363a41&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ycxwzh/51/20250604/index.m3u8?msisdn=df9329ce83f8a042245f6c4eb3d4c54f&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261210213107&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=8.142.213.0&SecurityKey=20261210213107&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6e8cbcfa608233af6b7ed7cba5e005dc&ddCalcu=c6dev58a0ck0baec5faab6c078d2e373ba6f&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "盐城新闻综合",
@@ -22641,7 +22667,7 @@
         },
         {
           "name": "淮安新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=e298482009c99e7055106a7554c37a48&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261210071036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=39.103.155.149&SecurityKey=20261210071036&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b0e8111795a1fbc909fd1774f2237c58&ddCalcu=8b50vcea78k31a2121f749757a11dffb9c09&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=a35409cc21eb4585bbb1d22452f72dd2&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261210213108&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=39.103.155.149&SecurityKey=20261210213108&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6c8d16efe211af21592b8e1b20c77ab3&ddCalcu=36bcva8a7dk71ac60e2fbe12e181ba2f9251&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "淮安新闻综合",
@@ -22654,7 +22680,7 @@
         },
         {
           "name": "泰州新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/tzxinwenzonghe/600/index.m3u8?msisdn=ad3906794b4d8f1756db02a28ef7f221&mdspid=&spid=699067&netType=0&sid=5500469354&pid=2028597139&timestamp=20261210071036&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731818&ParentNodeID=-99&assertID=5500469354&client_ip=8.142.213.0&SecurityKey=20261210071036&promotionId=&mvid=5102012615&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c184b2776f960247011820100f9426d2&ddCalcu=2cd1v68a24k4ba92f707061f092680121407&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/tzxinwenzonghe/600/index.m3u8?msisdn=1bc5bd8e8a044b0f1847738916ad7fcf&mdspid=&spid=699067&netType=0&sid=5500469354&pid=2028597139&timestamp=20261210213108&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731818&ParentNodeID=-99&assertID=5500469354&client_ip=39.103.155.149&SecurityKey=20261210213108&promotionId=&mvid=5102012615&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0a55928355e1d139d73cd01865067137&ddCalcu=703av15a75k69a02586385150ed1cd3173d9&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "泰州新闻综合",
@@ -22667,7 +22693,7 @@
         },
         {
           "name": "连云港新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=6f66496bfb1c9c7a9302457ab1dcf808&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261210071037&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=39.103.155.149&SecurityKey=20261210071037&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=51e5851fe981dc00c06f339507304324&ddCalcu=4521v3ea45x08a35710f5e993831fd6c00c0&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=f0ea810410de769af598511f0e7830cf&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261210213108&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=39.103.155.149&SecurityKey=20261210213108&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4544ddc4c9a4748589c34707b44fb300&ddCalcu=0405v34ab4xfda4d4cb47c097a4437c49885&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "连云港新闻综合",
@@ -22680,7 +22706,7 @@
         },
         {
           "name": "宿迁新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/sqxinwenzonghe/600/index.m3u8?msisdn=1797f98015bdd2611167ee54e4c71910&mdspid=&spid=699067&netType=0&sid=5500469357&pid=2028597139&timestamp=20261210071037&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731832&ParentNodeID=-99&assertID=5500469357&client_ip=39.103.155.149&SecurityKey=20261210071037&promotionId=&mvid=5102012616&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9cec5a245a13be50ceae956422fe5853&ddCalcu=395cv8ea5cke5afa2224456a5193ebaee5c0&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/sqxinwenzonghe/600/index.m3u8?msisdn=6cf3689b58b9e2273dfe27495b6b98fa&mdspid=&spid=699067&netType=0&sid=5500469357&pid=2028597139&timestamp=20261210213109&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731832&ParentNodeID=-99&assertID=5500469357&client_ip=8.142.213.0&SecurityKey=20261210213109&promotionId=&mvid=5102012616&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=02142d56f772eedd62a782e17a8c7c14&ddCalcu=4012vc1a74kc2a8da5761fe727827eae2d6d&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "宿迁新闻综合",
@@ -22693,7 +22719,7 @@
         },
         {
           "name": "徐州新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=38483406398713bd3b137ea18c65c9c9&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261210071037&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=39.103.155.149&SecurityKey=20261210071037&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2b2827d8db3251af3e7e43e1475c2ef7&ddCalcu=72fbve2a28xc2a577d481deb3342e571ea3f&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=a7b98cd2c3f7264f17dd8f1ea07f662b&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261210213109&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=39.103.155.149&SecurityKey=20261210213109&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a0b06f3482999ae0a5c33e2b93565551&ddCalcu=1a50v5ba50x66a5f3394b822e93939ca5ea0&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "徐州新闻综合",
@@ -22706,7 +22732,7 @@
         },
         {
           "name": "优漫卡通频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=8de62c5c4fd6106c76ae91572a7915d3&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261210071038&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=8.142.213.0&SecurityKey=20261210071038&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=99993191b8ab3159c020e7be481588f3&ddCalcu=39f9v89a89x53a118941ebb87aeb032105c9&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=c2097ba425b778fa1f6506d4cdd84d79&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261210213110&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=8.142.213.0&SecurityKey=20261210213110&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=46978685e6a4ce3906a22b32c7f51838&ddCalcu=8436v89a17x58af678c52e36ba242cae6309&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "优漫卡通频道",
@@ -22719,7 +22745,7 @@
         },
         {
           "name": "南通新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ntxwzh/51/20250604/index.m3u8?msisdn=618f913c8a665904fc1629ab22b3830b&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261210071039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=39.103.155.149&SecurityKey=20261210071039&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=16946d80990642e81d94bc01ba407b0a&ddCalcu=a106vb9a74l06a4da8b01909c0b64492de18&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ntxwzh/51/20250604/index.m3u8?msisdn=ef8c44b05cd771510765711463587444&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261210213110&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=8.142.213.0&SecurityKey=20261210213110&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=67cffb35032628e19152b6d0311aae8d&ddCalcu=d687vecaaflafa1b133500d362b622581e91&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "南通新闻综合",
@@ -22732,7 +22758,7 @@
         },
         {
           "name": "宜兴新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/yxxwzh/51/20250604/index.m3u8?msisdn=c4e50381115583ff3d93259507502667&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261210071039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=8.142.213.0&SecurityKey=20261210071039&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=007c39edfd96c88cffe94a915ff850ef&ddCalcu=f0e0v07a5cl83af9fe5d1f9da9469ce8f8fc&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/yxxwzh/51/20250604/index.m3u8?msisdn=380916efbc49a747d6ace7e5a2974f3e&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261210213110&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=8.142.213.0&SecurityKey=20261210213110&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6103d9d5abcbb5bcb01a00c90a4ffc0d&ddCalcu=d601vc0af3lfda49ad059acb0c0bab150bbc&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "宜兴新闻综合",
@@ -22745,7 +22771,7 @@
         },
         {
           "name": "溧水新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/wxxwzh/51/20250604/index.m3u8?msisdn=21cdcf5b27585d3352eebe2fb77c594f&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261210071039&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=8.142.213.0&SecurityKey=20261210071039&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f7ab27272d06f755e02ece31f519b8c7&ddCalcu=7fc7v8aabbb92a1752f7123de0c6ef2705e5&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/wxxwzh/51/20250604/index.m3u8?msisdn=2d2d72677e194919121ec8cc60fbfa1d&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261210213111&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=39.103.155.149&SecurityKey=20261210213111&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=77f701fc360cc09d9612499e9768252c&ddCalcu=c727v5fa27b80a617f9ce396904c2c10699d&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "溧水新闻综合",
@@ -22758,7 +22784,7 @@
         },
         {
           "name": "陕西银龄频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxylpd/51/20250804/index.m3u8?msisdn=accd8c0c5369d2abbab4cbac75314f7e&mdspid=&spid=600572&netType=0&sid=5910022191&pid=2028597139&timestamp=20261210071040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909362&ParentNodeID=-99&assertID=5910022191&client_ip=39.103.155.149&SecurityKey=20261210071040&promotionId=&mvid=5900006714&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c2c17d55d1741fb4c7302f50d9540dbb&ddCalcu=bcb2vdca01b47a5d95d50d51f724013f7bc4&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxylpd/51/20250804/index.m3u8?msisdn=0f56df01771aff4e777626b04c7ffca4&mdspid=&spid=600572&netType=0&sid=5910022191&pid=2028597139&timestamp=20261210213111&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909362&ParentNodeID=-99&assertID=5910022191&client_ip=8.142.213.0&SecurityKey=20261210213111&promotionId=&mvid=5900006714&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b4dd5d22b182acc448441441b885afaa&ddCalcu=aba4vfdaadb55a8d82b21b4148124a4c8c44&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "陕西银龄频道",
@@ -22771,7 +22797,7 @@
         },
         {
           "name": "陕西都市青春频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxdsqc/51/20250804/index.m3u8?msisdn=64d8e0940730f1a0e95c711a8200a402&mdspid=&spid=600572&netType=0&sid=5910022190&pid=2028597139&timestamp=20261210071040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909358&ParentNodeID=-99&assertID=5910022190&client_ip=8.142.213.0&SecurityKey=20261210071040&promotionId=&mvid=5900006713&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f919ffac6442d16ddf93c40a011e9137&ddCalcu=7f39v11a99befa1f1a0ca60444c23d91f6dd&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxdsqc/51/20250804/index.m3u8?msisdn=ab66de436a73b8042f0df046437223dc&mdspid=&spid=600572&netType=0&sid=5910022190&pid=2028597139&timestamp=20261210213111&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909358&ParentNodeID=-99&assertID=5910022190&client_ip=8.142.213.0&SecurityKey=20261210213111&promotionId=&mvid=5900006713&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ee92acc8a3836a33f485238e68371bd6&ddCalcu=6edevb9a12b7aa3c8c68ea833823568a43f3&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "陕西都市青春频道",
@@ -22784,7 +22810,7 @@
         },
         {
           "name": "陕西体育休闲频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxtyxx/51/20250804/index.m3u8?msisdn=ccc965451608a333b54ba3ad2848bb27&mdspid=&spid=600572&netType=0&sid=5910022189&pid=2028597139&timestamp=20261210071040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909356&ParentNodeID=-99&assertID=5910022189&client_ip=39.103.155.149&SecurityKey=20261210071040&promotionId=&mvid=5900006712&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2f74dc620cbbac2feb1f8340d5662cfc&ddCalcu=c2ffvc7a24b6da6c56d2004c3b8bfa1cb2ef&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxtyxx/51/20250804/index.m3u8?msisdn=21d0fbe28e1f96a8ba02be88385ae5a5&mdspid=&spid=600572&netType=0&sid=5910022189&pid=2028597139&timestamp=20261210213112&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909356&ParentNodeID=-99&assertID=5910022189&client_ip=39.103.155.149&SecurityKey=20261210213112&promotionId=&mvid=5900006712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=907dd85b3ce4e85aaa9b6e22cfffa59a&ddCalcu=a990v57aadbfdaf8f5cb232cee64be98a5aa&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "陕西体育休闲频道",
@@ -22797,7 +22823,7 @@
         },
         {
           "name": "陕西秦腔频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxqqpd/51/20250804/index.m3u8?msisdn=5bbf0630623c908402c48246ac45a016&mdspid=&spid=600572&netType=0&sid=5910022188&pid=2028597139&timestamp=20261210071040&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909303&ParentNodeID=-99&assertID=5910022188&client_ip=8.142.213.0&SecurityKey=20261210071040&promotionId=&mvid=5900006711&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=56cb9dcd80cbb5b91b720a22f6e75945&ddCalcu=5546v9ca5bb79aed6cfd2820ac0b2b75bb19&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxqqpd/51/20250804/index.m3u8?msisdn=07379987c56ee82edbb8484c0d7dff84&mdspid=&spid=600572&netType=0&sid=5910022188&pid=2028597139&timestamp=20261210213112&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909303&ParentNodeID=-99&assertID=5910022188&client_ip=8.142.213.0&SecurityKey=20261210213112&promotionId=&mvid=5900006711&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=916885cd010a26560d30dc3a0e6a58e0&ddCalcu=09e1v86a58ba8a65ec0da031c0da0236d506&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "陕西秦腔频道",
@@ -22810,7 +22836,7 @@
         },
         {
           "name": "陕西新闻资讯频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxxwzx/51/20250804/index.m3u8?msisdn=fd76c92babb218f340f7166672c4e11c&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261210071041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=8.142.213.0&SecurityKey=20261210071041&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d173ce91a0eaf6fa08043b0e50bcaa06&ddCalcu=6d01va7aa3accabe0951ea00be3a4f068f0a&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxxwzx/51/20250804/index.m3u8?msisdn=4e4fca0946bdebc4f720839879a13b08&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261210213113&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=39.103.155.149&SecurityKey=20261210213113&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b5a360797dbe2c24e9d3e39adbe055a8&ddCalcu=8ba5v5aa53a06ae0b7d9a79d3bee32dc92e4&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "陕西新闻资讯频道",
@@ -22823,7 +22849,7 @@
         },
         {
           "name": "财富天下",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cftx/51/20250804/index.m3u8?msisdn=f7c00793f776feb75a19d5105e71a73b&mdspid=&spid=600697&netType=0&sid=5910022193&pid=2028597139&timestamp=20261210071041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923159&ParentNodeID=-99&assertID=5910022193&client_ip=39.103.155.149&SecurityKey=20261210071041&promotionId=&mvid=5900006715&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a6c21daae6abea8461daaca391c32287&ddCalcu=7a86v2ca22d31acd1a9a3ea6caabaeda1864&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cftx/51/20250804/index.m3u8?msisdn=d9ebc114b180763002478f5d6577df28&mdspid=&spid=600697&netType=0&sid=5910022193&pid=2028597139&timestamp=20261210213113&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923159&ParentNodeID=-99&assertID=5910022193&client_ip=39.103.155.149&SecurityKey=20261210213113&promotionId=&mvid=5900006715&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d19d26169238561e7f4bc89088123995&ddCalcu=5d91v99a3dd22a168186099283c8b546f17e&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "财富天下",
@@ -22836,7 +22862,7 @@
         },
         {
           "name": "镇江新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=bd0c8bbc719395b4affc692d64071dd9&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261210071041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=8.142.213.0&SecurityKey=20261210071041&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=186b6b8689267809fc79ecea7b256ec1&ddCalcu=11c8ve6a6bx56a2bb876a8e9c2e69778c0f9&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=3c3f9f9f64aab0bfa13a37415317d689&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261210213113&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=39.103.155.149&SecurityKey=20261210213113&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d2ef0794b6b35016e04a5a5c5b08aa63&ddCalcu=3d62vaeaafx80a07b954cb56ab53a54001e6&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "镇江新闻综合",
@@ -22849,7 +22875,7 @@
         },
         {
           "name": "广东珠江频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/szxwzh/51/20250604/index.m3u8?msisdn=21efa7ff0ef6ac959f048188bfae4d11&mdspid=&spid=600697&netType=0&sid=5910022410&pid=2028597139&timestamp=20261210071041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731952&ParentNodeID=-99&assertID=5910022410&client_ip=39.103.155.149&SecurityKey=20261210071041&promotionId=&mvid=5102012610&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2694d3c23ceb9e9f7f0aa7c87391f350&ddCalcu=0256v39af4l1da933c7283cc7eaba90ef97f&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/szxwzh/51/20250604/index.m3u8?msisdn=c5b026a28fe569555bb57698571fb7f1&mdspid=&spid=600697&netType=0&sid=5910022410&pid=2028597139&timestamp=20261210213114&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731952&ParentNodeID=-99&assertID=5910022410&client_ip=8.142.213.0&SecurityKey=20261210213114&promotionId=&mvid=5102012610&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2635a2e2527cde2a655e3692c04212eb&ddCalcu=b2e6v23a15l2aa420ec22592673ced5e526a&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "广东珠江频道",
@@ -22862,7 +22888,7 @@
         },
         {
           "name": "吉林生活频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlshpd/51/20261014/index.m3u8?msisdn=224accb51933cb6cab73251ef61c136b&mdspid=&spid=600572&netType=0&sid=5910022519&pid=2028597139&timestamp=20261210071041&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553133&ParentNodeID=-99&assertID=5910022519&client_ip=39.103.155.149&SecurityKey=20261210071041&promotionId=&mvid=5900006890&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a77af6a4d0d4ee6a2c86eb6523a5b1f6&ddCalcu=6af7v17abad5faa63a245d60bde46e8ec62a&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlshpd/51/20261014/index.m3u8?msisdn=dcaf3a560d75633b11a35ec80ef162df&mdspid=&spid=600572&netType=0&sid=5910022519&pid=2028597139&timestamp=20261210213114&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553133&ParentNodeID=-99&assertID=5910022519&client_ip=8.142.213.0&SecurityKey=20261210213114&promotionId=&mvid=5900006890&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9322ea9f3840b9bca792fc160c1ca267&ddCalcu=7963v22aa2dcea1ac90f6318c4f02b997bac&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "吉林生活频道",
@@ -22875,7 +22901,7 @@
         },
         {
           "name": "吉林综艺文化频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlzywhpd/51/20261014/index.m3u8?msisdn=d8ef326afb4028dcd9afba3c8286a994&mdspid=&spid=600572&netType=0&sid=5910022520&pid=2028597139&timestamp=20261210071042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553163&ParentNodeID=-99&assertID=5910022520&client_ip=8.142.213.0&SecurityKey=20261210071042&promotionId=&mvid=5900006893&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=af70940b479cc6d1729b77b28b5592dc&ddCalcu=cadfv27a90d59a54b08b24b7797cbc962d71&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlzywhpd/51/20261014/index.m3u8?msisdn=0417ac3d41bafc21a2dd5b9c977f05a7&mdspid=&spid=600572&netType=0&sid=5910022520&pid=2028597139&timestamp=20261210213114&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553163&ParentNodeID=-99&assertID=5910022520&client_ip=39.103.155.149&SecurityKey=20261210213114&promotionId=&mvid=5900006893&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=78bf8be79a86e5af5c10d8b83e490ed9&ddCalcu=97d8veba0fd98a4bee3789ba88d60e15ca5f&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "吉林综艺文化频道",
@@ -22888,7 +22914,7 @@
         },
         {
           "name": "吉林乡村频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlxcpd/51/20261014/index.m3u8?msisdn=e96a7765ccac9f5ef76a32746ba8b04f&mdspid=&spid=600572&netType=0&sid=5910022521&pid=2028597139&timestamp=20261210071042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553176&ParentNodeID=-99&assertID=5910022521&client_ip=8.142.213.0&SecurityKey=20261210071042&promotionId=&mvid=5900006891&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=214edc32f819036339fddd608d1371d6&ddCalcu=62d1v14a7ed3da1cd3820f68d1d9d0f39633&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlxcpd/51/20261014/index.m3u8?msisdn=a8ca732c926f958c2eb4b054bc3c7d93&mdspid=&spid=600572&netType=0&sid=5910022521&pid=2028597139&timestamp=20261210213115&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553176&ParentNodeID=-99&assertID=5910022521&client_ip=39.103.155.149&SecurityKey=20261210213115&promotionId=&mvid=5900006891&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6dd923f2c2daaba584d84571581650f1&ddCalcu=16fdv0da59d62a138f521c725d4a8adb4a85&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "吉林乡村频道",
@@ -22901,7 +22927,7 @@
         },
         {
           "name": "吉林影视频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlyspd/51/20261014/index.m3u8?msisdn=666393e804456f42042503a94ae37b17&mdspid=&spid=600572&netType=0&sid=5910022522&pid=2028597139&timestamp=20261210071042&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553184&ParentNodeID=-99&assertID=5910022522&client_ip=8.142.213.0&SecurityKey=20261210071042&promotionId=&mvid=5900006892&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=014ff8829688fcd00146ab370b57f110&ddCalcu=0011v14affd7fa58b8027936b8a86f4c1d00&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlyspd/51/20261014/index.m3u8?msisdn=f84e5769720df8a3464d7094c1d46b4b&mdspid=&spid=600572&netType=0&sid=5910022522&pid=2028597139&timestamp=20261210213115&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553184&ParentNodeID=-99&assertID=5910022522&client_ip=8.142.213.0&SecurityKey=20261210213115&promotionId=&mvid=5900006892&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b46e22b99f1368f8e59740673a4678dc&ddCalcu=cbd4v86a7ed62a42ab39796f014376985fe8&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "吉林影视频道",
@@ -22914,7 +22940,7 @@
         },
         {
           "name": "吉林都市频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jldspd/51/20261014/index.m3u8?msisdn=2d0d18fa47cb3b663006a74675a777bb&mdspid=&spid=600572&netType=0&sid=5910022523&pid=2028597139&timestamp=20261210071043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553190&ParentNodeID=-99&assertID=5910022523&client_ip=39.103.155.149&SecurityKey=20261210071043&promotionId=&mvid=5900006889&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d2790caedc5d5ec797c2e78d80751ff8&ddCalcu=8df2vf7a19d50a7c0a8edd8c75ed25ce7c97&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jldspd/51/20261014/index.m3u8?msisdn=00631b23e1309b5d84cf0d68392befba&mdspid=&spid=600572&netType=0&sid=5910022523&pid=2028597139&timestamp=20261210213116&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553190&ParentNodeID=-99&assertID=5910022523&client_ip=39.103.155.149&SecurityKey=20261210213116&promotionId=&mvid=5900006889&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=75a7ca0762fad876df23e1f7e3a41ff3&ddCalcu=37f5vfaa17d4caaa30e776f21fea3d28f7d6&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "吉林都市频道",
@@ -22927,7 +22953,7 @@
         },
         {
           "name": "赛事最经典",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/saishijingdian/51/20250514/index.m3u8?msisdn=ef59fe877e8838b152fadfe9671f7d2f&mdspid=&spid=699004&netType=0&sid=5500592947&pid=2028597139&timestamp=20261210071043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=646596895&ParentNodeID=-99&assertID=5500592947&client_ip=39.103.155.149&SecurityKey=20261210071043&promotionId=&mvid=5101034296&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a23904065f89d0fc67330e68e96705a3&ddCalcu=3aa2v53a09k70a6490e6856fe8093d307f6c&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/saishijingdian/51/20250514/index.m3u8?msisdn=70fa0997707f8fc59d956b6aba630da6&mdspid=&spid=699004&netType=0&sid=5500592947&pid=2028597139&timestamp=20261210213116&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=646596895&ParentNodeID=-99&assertID=5500592947&client_ip=39.103.155.149&SecurityKey=20261210213116&promotionId=&mvid=5101034296&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ad71538d21c13aa3cd00824ae7c6b555&ddCalcu=5a5dv57ab1k65ac378eda2412c81030adac3&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "赛事最经典",
@@ -22940,7 +22966,7 @@
         },
         {
           "name": "体坛名栏汇",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/titanminglan/51/20250514/index.m3u8?msisdn=88e68589197396299cd82106782ab8dd&mdspid=&spid=699004&netType=0&sid=5500315687&pid=2028597139&timestamp=20261210071043&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629943305&ParentNodeID=-99&assertID=5500315687&client_ip=8.142.213.0&SecurityKey=20261210071043&promotionId=&mvid=5101034219&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ca5d0be83a1ad9fdfa409198808f1714&ddCalcu=4c1av75a1dbf0a8b0e88839a119a0d49affd&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/titanminglan/51/20250514/index.m3u8?msisdn=398494edc9163a0aff26c6f909862120&mdspid=&spid=699004&netType=0&sid=5500315687&pid=2028597139&timestamp=20261210213116&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629943305&ParentNodeID=-99&assertID=5500315687&client_ip=39.103.155.149&SecurityKey=20261210213116&promotionId=&mvid=5101034219&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4f86aae12f9640841c87b628221b4962&ddCalcu=246fv98a46bbaa1a2e21822f69b67480c814&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "体坛名栏汇",
@@ -22953,7 +22979,7 @@
         },
         {
           "name": "四海钓鱼",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/peoplecn/shdiaoyu/1200/index.m3u8?msisdn=ac98ee12680898a3227657d4070322c4&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261210071044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=39.103.155.149&SecurityKey=20261210071044&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2dcd3a8efb4948f92e75ae6e186633e9&ddCalcu=92edv3ca3dl63a6a881eef6be4a95478ef29&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/peoplecn/shdiaoyu/1200/index.m3u8?msisdn=1c4fdcb99779822d8f626ef4498b7eff&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261210213116&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=8.142.213.0&SecurityKey=20261210213116&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=34bb3a0fe64e53dc7a246d8dd0a667a6&ddCalcu=63a4v7ba6bl63aaa00dfde86d46e4523ad7c&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "四海钓鱼",
@@ -22966,7 +22992,7 @@
         },
         {
           "name": "24小时城市联赛轮播台",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/51/20240603/index.m3u8?msisdn=93f71fe7f30b76623fcc452b507113ac&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261210071044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=8.142.213.0&SecurityKey=20261210071044&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a03eac6b96b4112d5b37f2b0f65d8d3c&ddCalcu=ca30vd3a8eldaa5c66fb09b62bf47131b25d&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/51/20240603/index.m3u8?msisdn=5a43afb2358566e1291f8472cb152dd2&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261210213116&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=39.103.155.149&SecurityKey=20261210213116&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=18e8395c6222c885b424ea756ba8a495&ddCalcu=5198v4eaa8l83aa9b56c5672a2e24c2848b5&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "24小时城市联赛轮播台",
@@ -22979,7 +23005,7 @@
         },
         {
           "name": "武术世界",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/wssj/51/20250915/index.m3u8?msisdn=dcdff7c4bc4f3e180b9d10065a601075&mdspid=&spid=600697&netType=0&sid=5910022201&pid=2028597139&timestamp=20261210071044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=958475359&ParentNodeID=-99&assertID=5910022201&client_ip=39.103.155.149&SecurityKey=20261210071044&promotionId=&mvid=5900006724&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4ee6edd7ffe6cf5d1a32dc002b3a7a5c&ddCalcu=c45evaea76baea3dbd270f0fced62c3fa51d&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/wssj/51/20250915/index.m3u8?msisdn=a760355ccb2ba9be83c222535b399870&mdspid=&spid=600697&netType=0&sid=5910022201&pid=2028597139&timestamp=20261210213117&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=958475359&ParentNodeID=-99&assertID=5910022201&client_ip=39.103.155.149&SecurityKey=20261210213117&promotionId=&mvid=5900006724&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a4c5c0b263e6596bd4c705786a726377&ddCalcu=7a74v3ca65b2ca70ab6286735e0675c946db&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "武术世界",
@@ -22992,7 +23018,7 @@
         },
         {
           "name": "快乐垂钓",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmklcd/51/20251225/index.m3u8?msisdn=4a6cd2322376b02d647840ce4edc89eb&mdspid=&spid=600603&netType=0&sid=5910022317&pid=2028597139&timestamp=20261210071044&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961930263&ParentNodeID=-99&assertID=5910022317&client_ip=8.142.213.0&SecurityKey=20261210071044&promotionId=&mvid=5900006783&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=decd893e4878e29ee667857e3c05ae3a&ddCalcu=ad3evecaada58a09c33ee47857887e6269ee&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmklcd/51/20251225/index.m3u8?msisdn=959664592f1d6c264a3d226aab5578cc&mdspid=&spid=600603&netType=0&sid=5910022317&pid=2028597139&timestamp=20261210213117&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961930263&ParentNodeID=-99&assertID=5910022317&client_ip=39.103.155.149&SecurityKey=20261210213117&promotionId=&mvid=5900006783&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=05812845a4d235a03d2e571da2f0b896&ddCalcu=6095v88ab1a02af824a5da147d52e325da30&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "快乐垂钓",
@@ -23005,7 +23031,7 @@
         },
         {
           "name": "建党105周年巡礼",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002413/51/20210706/index.m3u8?msisdn=55338e8a2a43ddcecdbfdf85af2e4ede&mdspid=&spid=800033&netType=0&sid=5910019527&pid=2028597139&timestamp=20261210071045&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713600957&ParentNodeID=-99&assertID=5910019527&client_ip=8.142.213.0&SecurityKey=20261210071045&promotionId=&mvid=5900002443&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dc7b2c05902c524c37492fee71daf713&ddCalcu=3d1cv77afbla2adc1075e9e0f22c9542743c&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002413/51/20210706/index.m3u8?msisdn=a50965d6d4e5c0a89795b7976e9b6ae1&mdspid=&spid=800033&netType=0&sid=5910019527&pid=2028597139&timestamp=20261210213117&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713600957&ParentNodeID=-99&assertID=5910019527&client_ip=39.103.155.149&SecurityKey=20261210213117&promotionId=&mvid=5900002443&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=149e82db027bc1f0d856dcb3ee2db27a&ddCalcu=a174v29abeld8a22edeb30b2c7db6c518fd0&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "建党105周年巡礼",
@@ -23018,7 +23044,7 @@
         },
         {
           "name": "经典香港电影",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/virtuallive/5100180869/150/index.m3u8?msisdn=c67b7254f8b7102ce444192ed139b53c&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261210071045&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=8.142.213.0&SecurityKey=20261210071045&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2cf19634de15986785b3262733fe5474&ddCalcu=427cv4fa51be9af633347d2e612539b85687&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/virtuallive/5100180869/150/index.m3u8?msisdn=e076820a496da33eba3c409e69e51d2b&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261210213117&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=8.142.213.0&SecurityKey=20261210213117&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=047fdb97b667e20b1c6552e90f3a2eb5&ddCalcu=50b4ve7a2fbada3bf9079be626575e62c01b&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "经典香港电影",
@@ -23031,7 +23057,7 @@
         },
         {
           "name": "新片放映厅",
-          "url": "http://gslbmgsplive.miguvideo.com/wd-virtuallive5100030975-150/index.m3u8?msisdn=e67d39f0b4f892dcc202544785aed22a&mdspid=&spid=800033&netType=0&sid=5500035175&pid=2028597139&timestamp=20261210071045&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=619495952&ParentNodeID=-99&assertID=5500035175&client_ip=8.142.213.0&SecurityKey=20261210071045&promotionId=&mvid=5100030975&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=90f7d77154d39b2e53e3ce1f4c1f3391&ddCalcu=1990v3fa37lfda17c741f514edc339eb325e&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd-virtuallive5100030975-150/index.m3u8?msisdn=241acc83c8c69ecd1fed34388497e26b&mdspid=&spid=800033&netType=0&sid=5500035175&pid=2028597139&timestamp=20261210213118&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=619495952&ParentNodeID=-99&assertID=5500035175&client_ip=39.103.155.149&SecurityKey=20261210213118&promotionId=&mvid=5100030975&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=64815aee34e70450a885500ee2a7ec7e&ddCalcu=e674vc8ae1l75aaa2eeee3040e57508485a0&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "新片放映厅",
@@ -23044,7 +23070,7 @@
         },
         {
           "name": "CHC影迷电影",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/chcymdy/51/20250415/index.m3u8?msisdn=bb5de4375f09f57299cc7b7de819cadd&mdspid=&spid=699004&netType=0&sid=5910022176&pid=2028597139&timestamp=20261210071045&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=952383261&ParentNodeID=-99&assertID=5910022176&client_ip=8.142.213.0&SecurityKey=20261210071045&promotionId=&mvid=5900006704&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5d3ecfd94abd0f307e3a7f0ae2b46d52&ddCalcu=255dvd3a6ea4cabf2de9a40afb7da03fe370&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/chcymdy/51/20250415/index.m3u8?msisdn=91e7d7c180a1fae24da8d8fae4127ba8&mdspid=&spid=699004&netType=0&sid=5910022176&pid=2028597139&timestamp=20261210213119&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=952383261&ParentNodeID=-99&assertID=5910022176&client_ip=8.142.213.0&SecurityKey=20261210213119&promotionId=&mvid=5900006704&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dbf685792e0518560279b84d2d42bd26&ddCalcu=6d2bvdfab6a28a45d729d24e80b591782506&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CHC影迷电影",
@@ -23057,7 +23083,7 @@
         },
         {
           "name": "和美乡途轮播台",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002411/51/20210706/index.m3u8?msisdn=195e1466e64b6b25b592a334f29ce6cf&mdspid=&spid=800033&netType=0&sid=5910019525&pid=2028597139&timestamp=20261210071045&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713591450&ParentNodeID=-99&assertID=5910019525&client_ip=39.103.155.149&SecurityKey=20261210071045&promotionId=&mvid=5900002421&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e35cb4f833935e3316c96e57cade01e8&ddCalcu=8ee3v15a0cyebad4afc87353e96395ce6313&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002411/51/20210706/index.m3u8?msisdn=77fade07261fea80013233e3b06691ca&mdspid=&spid=800033&netType=0&sid=5910019525&pid=2028597139&timestamp=20261210213119&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713591450&ParentNodeID=-99&assertID=5910019525&client_ip=8.142.213.0&SecurityKey=20261210213119&promotionId=&mvid=5900002421&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e7f14f93e323d3e35bd007eb835727ed&ddCalcu=dee7v7fa21y74a5f3983bee372030dd3be53&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "和美乡途轮播台",
@@ -23070,7 +23096,7 @@
         },
         {
           "name": "南方影视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=138d797512fdd46303b1e176f7246453&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261210071046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=8.142.213.0&SecurityKey=20261210071046&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d5bd577af1d7217bce0f5588a2a11222&ddCalcu=2d25v2ba1dk15aa727aa8f815d57f201e7cb&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=b491d99f9ee1703b52e725252d9b34af&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261210213119&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=8.142.213.0&SecurityKey=20261210213119&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f1fcfc7c549dfe3be7134bc619490583&ddCalcu=3f81v5fa0ck9fa4c971c65c4b94d3f1e73eb&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "南方影视",
@@ -23083,7 +23109,7 @@
         },
         {
           "name": "嘉佳卡通",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=a34d755ffcce3a17770c3e58ec0b9d81&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261210071046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=39.103.155.149&SecurityKey=20261210071046&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6a9b87fe23622e17680268d0533e0527&ddCalcu=762av59a0bbe8a373f5e02d38662220e8167&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=de1fc63eb710bc3fc6d38c269da55b4c&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261210213119&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=8.142.213.0&SecurityKey=20261210213119&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4754ade22e63ef3e8393351bdc6ad6cb&ddCalcu=b4c7v65ad4baaa6dced2b21e56333e9f338e&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "嘉佳卡通",
@@ -23096,7 +23122,7 @@
         },
         {
           "name": "经典动画大集合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jingdiandonghua/51/20250514/index.m3u8?msisdn=10fa6ed2ec62b6a78f3cd832951f36e9&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261210071046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=8.142.213.0&SecurityKey=20261210071046&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=004c69680b80edfbc722cfed120902bb&ddCalcu=b0b0v24a0ca96a092618d0ebf8c02e2d7fcb&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jingdiandonghua/51/20250514/index.m3u8?msisdn=c22df6c370435b7087d6447090b2e730&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261210213119&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=39.103.155.149&SecurityKey=20261210213119&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b844e597f4bb087009e31c62a7c48fdb&ddCalcu=bbd8vf4a84a4eac579a72f64cb1b30e89700&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "经典动画大集合",
@@ -23109,7 +23135,7 @@
         },
         {
           "name": "CETV1",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv1/51/20240709/index.m3u8?msisdn=74872f8d716b28e18aaa09676c7117fe&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261210071046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=8.142.213.0&SecurityKey=20261210071046&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9d174672eb3f23bc5eca7a07e1456d1b&ddCalcu=b91dvd1a67d54a4617e27e0ba37fa2c3eb5c&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv1/51/20240709/index.m3u8?msisdn=9e3f7756ed792a10e4f2975ab2438018&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261210213120&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=39.103.155.149&SecurityKey=20261210213120&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d6025ae1dbf6b3ddbe83a88400b4d4aa&ddCalcu=ada6v40ad2d45aba0e014d8b8fa63b83edbd&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CETV1",
@@ -23122,7 +23148,7 @@
         },
         {
           "name": "CETV2",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv2/51/20240709/index.m3u8?msisdn=53de2066315cd3874afdff6ac86c90b2&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261210071046&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=8.142.213.0&SecurityKey=20261210071046&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d62e1ad3f8c3a73160395c89afd0ffae&ddCalcu=eda6vf2afea01adafda39f88cc539a370361&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv2/51/20240709/index.m3u8?msisdn=7d2d11817ff65e356fc563eaa2578e95&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261210213120&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=8.142.213.0&SecurityKey=20261210213120&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d7cf94fc6298c1d2d04243dcb953c678&ddCalcu=8d77v6cacfa39a549fbcc6d239482c410dd2&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CETV2",
@@ -23135,7 +23161,7 @@
         },
         {
           "name": "CETV4",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8?msisdn=923b2b529a358dc494f62c53228f9641&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261210071047&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=8.142.213.0&SecurityKey=20261210071047&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=145b3567cbeaa456fe1ebec6e84d75b4&ddCalcu=41b4v55a7bbd3a4586e76ccbeebaea14e5f6&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8?msisdn=d42a4fe3828d3a63ce9335c5540a7d73&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261210213120&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=8.142.213.0&SecurityKey=20261210213120&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=739479d87cdb66d20c02b2b87c282684&ddCalcu=4783v69a24b87a29cd7887bc2dbb2606cd02&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CETV4",
@@ -23148,7 +23174,7 @@
         },
         {
           "name": "山东教育",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sdjyws/51/20250915/index.m3u8?msisdn=c97b48267fbdb12b3a16b7f487b0c77d&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261210071047&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=39.103.155.149&SecurityKey=20261210071047&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dac6a3e459fbf6e3e8d9d738fbb17d93&ddCalcu=3d9avdca76b1aab3bef485397fdb9fd68ee3&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sdjyws/51/20250915/index.m3u8?msisdn=1f2cd81f3251a05f0ce0ecf5a45557b2&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261210213120&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=39.103.155.149&SecurityKey=20261210213120&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=86dee15db16a11e2645e263fe2709741&ddCalcu=1846v7da9eb0ea7125edfb31662ae1514e62&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "山东教育",
@@ -23161,7 +23187,7 @@
         },
         {
           "name": "书画频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmxdm/51/20251225/index.m3u8?msisdn=c04fe718f294bb2323e741f2b041962b&mdspid=&spid=600603&netType=0&sid=5910022524&pid=2028597139&timestamp=20261210071048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968663920&ParentNodeID=-99&assertID=5910022524&client_ip=39.103.155.149&SecurityKey=20261210071048&promotionId=&mvid=5900006894&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0a41cb2b1841f714cee3569cfc922c20&ddCalcu=002avc4a21l2ca9bc2fbc19864513fe7e1c4&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmxdm/51/20251225/index.m3u8?msisdn=0c01472a60e5c30a5759496b16f45cee&mdspid=&spid=600603&netType=0&sid=5910022524&pid=2028597139&timestamp=20261210213121&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968663920&ParentNodeID=-99&assertID=5910022524&client_ip=8.142.213.0&SecurityKey=20261210213121&promotionId=&mvid=5900006894&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b87d623aa8c9094d6e401901de27a0a0&ddCalcu=0ba8v07aadl76a22e3da1a089c190049e46d&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "书画频道",
@@ -23174,7 +23200,7 @@
         },
         {
           "name": "新动力量创一流",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002409/51/20210706/index.m3u8?msisdn=d4b8a502bf4678c1c4dbcc6b6f9037a9&mdspid=&spid=800033&netType=0&sid=5910019523&pid=2028597139&timestamp=20261210071048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713589837&ParentNodeID=-99&assertID=5910019523&client_ip=8.142.213.0&SecurityKey=20261210071048&promotionId=&mvid=5900002419&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e79e2575602056284c87b4095d1bf068&ddCalcu=8e67v09afekb2a15d755960042b07586c248&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002409/51/20210706/index.m3u8?msisdn=8be2ba67de3591081aef5831a41bd888&mdspid=&spid=800033&netType=0&sid=5910019523&pid=2028597139&timestamp=20261210213122&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713589837&ParentNodeID=-99&assertID=5910019523&client_ip=8.142.213.0&SecurityKey=20261210213122&promotionId=&mvid=5900002419&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3dd3d291553afc6c11ac247120308856&ddCalcu=635dv8da83k0da3209211575432acfac161c&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "新动力量创一流",
@@ -23187,7 +23213,7 @@
         },
         {
           "name": "中华特产",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zhtc/51/20251103/index.m3u8?msisdn=26589b67956be46c724ff021012cd492&mdspid=&spid=600697&netType=0&sid=5910022295&pid=2028597139&timestamp=20261210071048&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=959986618&ParentNodeID=-99&assertID=5910022295&client_ip=8.142.213.0&SecurityKey=20261210071048&promotionId=&mvid=5900006771&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f7ff06fc557083dcd741aabd19116c66&ddCalcu=6f67vcfa6fw10a169f1cd5b5a7a018437ddc&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zhtc/51/20251103/index.m3u8?msisdn=992e79b65dd57b176c6039afe9d29b8f&mdspid=&spid=600697&netType=0&sid=5910022295&pid=2028597139&timestamp=20261210213122&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=959986618&ParentNodeID=-99&assertID=5910022295&client_ip=39.103.155.149&SecurityKey=20261210213122&promotionId=&mvid=5900006771&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3e50920ff8ee223a864e92bf64385dfd&ddCalcu=d3fevd5a50w89a32406fffb82e9ee242638a&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "中华特产",
@@ -23200,7 +23226,7 @@
         },
         {
           "name": "环球旅游",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/hqly/51/20250915/index.m3u8?msisdn=773a1038935e4c5619251f52e8e01b8e&mdspid=&spid=600697&netType=0&sid=5910022200&pid=2028597139&timestamp=20261210071049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=958475356&ParentNodeID=-99&assertID=5910022200&client_ip=39.103.155.149&SecurityKey=20261210071049&promotionId=&mvid=5900006723&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0a34fc8f1a050254f2353141ca056ec1&ddCalcu=10cave3a64b5fa0ca8cf114a1035503225f4&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/hqly/51/20250915/index.m3u8?msisdn=13b620b65c16d97abb78eb95417dbd32&mdspid=&spid=600697&netType=0&sid=5910022200&pid=2028597139&timestamp=20261210213122&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=958475356&ParentNodeID=-99&assertID=5910022200&client_ip=39.103.155.149&SecurityKey=20261210213122&promotionId=&mvid=5900006723&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0614558c4ba4db72783ddb43c0b86c8b&ddCalcu=b086vc1a64b85ab508cc344bbad4dd3b8772&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "环球旅游",
@@ -23213,7 +23239,7 @@
         },
         {
           "name": "梨园频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmc/51/20251225/index.m3u8?msisdn=fea09f458dc6d7acc5e0ac9705dc7853&mdspid=&spid=600697&netType=0&sid=5910022344&pid=2028597139&timestamp=20261210071049&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961930369&ParentNodeID=-99&assertID=5910022344&client_ip=8.142.213.0&SecurityKey=20261210071049&promotionId=&mvid=5900006785&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=eb2d38cc556e10f299b255127a160b41&ddCalcu=1e4bvb2a0db63a18ac7c2515565e21b09f92&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmc/51/20251225/index.m3u8?msisdn=5ce49fff11bbf7dcb9736920f8f1e5f8&mdspid=&spid=600697&netType=0&sid=5910022344&pid=2028597139&timestamp=20261210213122&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961930369&ParentNodeID=-99&assertID=5910022344&client_ip=8.142.213.0&SecurityKey=20261210213122&promotionId=&mvid=5900006785&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=258c01627cc76e99f2ed02af990600d9&ddCalcu=92d5v08a0cb60a019692f7ac2c07d6ee29f9&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "梨园频道",
@@ -23242,26 +23268,16 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 105,
+        "fetched_channels": 107,
         "failed_channels": [
           {
-            "name": "CCTV10科教",
-            "pid": "624878405",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "东南卫视",
-            "pid": "849116810",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "重庆卫视",
-            "pid": "738910914",
+            "name": "上视东方影视",
+            "pid": "617290047",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-09T23:10:49+00:00"
+        "fetched_at": "2026-12-10T13:31:22+00:00"
       }
     }
   }
