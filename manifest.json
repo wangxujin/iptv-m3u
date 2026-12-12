@@ -807,8 +807,8 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 105,
-      "channels": 105,
+      "input_channels": 106,
+      "channels": 106,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
@@ -816,11 +816,11 @@
       "invalid_or_non_http_removed": 0,
       "groups": {
         "央视": 27,
-        "卫视": 21,
-        "其它": 57
+        "卫视": 20,
+        "其它": 59
       },
-      "bytes": 99075,
-      "sha256": "54477fdbc49ab7357412125697cb007b3c8b28922f5e244733df1dfd8958725c",
+      "bytes": 100014,
+      "sha256": "7cc6097319f299dbff9c4b67e7ce5eff667fd0d36ff88e674a240d429cdb65a4",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -840,7 +840,7 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 105,
+        "fetched_channels": 106,
         "failed_channels": [
           {
             "name": "东南卫视",
@@ -848,24 +848,19 @@
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           },
           {
-            "name": "上视东方影视",
-            "pid": "617290047",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
-          },
-          {
-            "name": "体育休闲频道",
-            "pid": "626064707",
+            "name": "重庆卫视",
+            "pid": "738910914",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-12T01:16:32+00:00"
+        "fetched_at": "2026-12-12T16:38:57+00:00"
       }
     }
   },
   "file_count": 7,
   "province_count": 4,
-  "total_channels": 1209,
+  "total_channels": 1210,
   "current_provider_count": 6,
   "retained_provider_count": 0
 }
