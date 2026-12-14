@@ -807,8 +807,8 @@
   "skipped_servers": [],
   "extra_playlists": {
     "migu": {
-      "input_channels": 105,
-      "channels": 105,
+      "input_channels": 99,
+      "channels": 99,
       "duplicates_removed": 0,
       "exact_url_duplicates_removed": 0,
       "channel_duplicates_removed": 0,
@@ -816,11 +816,11 @@
       "invalid_or_non_http_removed": 0,
       "groups": {
         "央视": 27,
-        "卫视": 19,
-        "其它": 59
+        "卫视": 14,
+        "其它": 58
       },
-      "bytes": 99041,
-      "sha256": "899d08215cdddc5f2c9470d57981010b764d622f9507254336218e58804e41f7",
+      "bytes": 93461,
+      "sha256": "0dc6dd36d22505b61c57a43be50efbb02fb825b520c38a01eaec4efb7405fd2d",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -840,8 +840,33 @@
           "纪实"
         ],
         "catalogue_channels": 108,
-        "fetched_channels": 105,
+        "fetched_channels": 99,
         "failed_channels": [
+          {
+            "name": "东方卫视",
+            "pid": "651632648",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "广东卫视",
+            "pid": "608831231",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "江西卫视",
+            "pid": "783847495",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "陕西卫视",
+            "pid": "738910838",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "青海卫视",
+            "pid": "947472506",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
           {
             "name": "东南卫视",
             "pid": "849116810",
@@ -856,16 +881,21 @@
             "name": "重庆卫视",
             "pid": "738910914",
             "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+          },
+          {
+            "name": "体育休闲频道",
+            "pid": "626064707",
+            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-13T23:34:19+00:00"
+        "fetched_at": "2026-12-14T12:58:51+00:00"
       }
     }
   },
   "file_count": 7,
   "province_count": 4,
-  "total_channels": 1209,
+  "total_channels": 1203,
   "current_provider_count": 6,
   "retained_provider_count": 0
 }
