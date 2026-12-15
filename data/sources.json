@@ -19913,60 +19913,8 @@
     "migu": {
       "records": [
         {
-          "name": "CCTV1综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=a13f805a19530eb890d3d5c819b88808&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261215041703&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=8.142.213.0&SecurityKey=20261215041703&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0d9cc5c25f978ba32c0c755449ee32e5&ddCalcu=50edv29a3cyecae59c42455f5977c80bca23&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV1综合",
-            "tvg-name": "CCTV1综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2201/057/821/202204010054_1626677671392_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV2财经",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv2hd/1500/index.m3u8?msisdn=64612d1c979e9daa76c6cbd695ca53b1&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261215041702&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=39.103.155.149&SecurityKey=20261215041702&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=987b4d1c04088fb991940951da019ea8&ddCalcu=89a8ve7a9bz14a0da1dc10549008489f1b99&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV2财经",
-            "tvg-name": "CCTV2财经",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/346/945/202205311432_1626678578843_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV3综艺",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv3hd/2000/index.m3u8?msisdn=7537d9f3c0b03836d10d29722ab30a61&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261215041702&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=8.142.213.0&SecurityKey=20261215041702&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=596bf76c56f0f7dedd36d842cb41894a&ddCalcu=a549v96a8ba1fa47b6cc25468fd06f37ddde&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV3综艺",
-            "tvg-name": "CCTV3综艺",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/864/202204010055_1626679244629_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV4中文国际",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv4hd/1500/index.m3u8?msisdn=7537d9f3c0b03836d10d29722ab30a61&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261215041703&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=8.142.213.0&SecurityKey=20261215041703&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f20abf5c790f7033ba3fb980316c1792&ddCalcu=2f92v70a1aycba6f153c078990bff730a3b3&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV4中文国际",
-            "tvg-name": "CCTV4中文国际",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/346/947/202204010054_1626679413842_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
           "name": "CCTV5体育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=a907cf5eec9b56542bc2e69fd3a13f05&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261215041702&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=39.103.155.149&SecurityKey=20261215041702&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=826a99f22c2e0184427fa8de7e79fa13&ddCalcu=3812va6afaw99a79ef72e2dc82aef0712844&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=472b50ea36bf0bc1d3c5f6171510e31f&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261215191353&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=39.103.155.149&SecurityKey=20261215191353&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9e47788092442aa1459969dee61aeb93&ddCalcu=399evb4ae7wa7a1868e0e9d29464929a5a41&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5体育",
@@ -19979,1287 +19927,13 @@
         },
         {
           "name": "CCTV5+体育赛事",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=03b9ef5f30f05d6ac17ce853c966a180&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261215041704&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=39.103.155.149&SecurityKey=20261215041704&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7257a71544b974b7f20b714f37239190&ddCalcu=0792v15a97x3aa277135f4441b79b7042bf7&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=9a3919b1cca9db21810f69593a37cc27&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261215191355&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=39.103.155.149&SecurityKey=20261215191355&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=69b1e93bf690bc4838d0ec9f036ce065&ddCalcu=5669v0bae1xcea69330bff96c9e00bdc8438&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5+体育赛事",
             "tvg-name": "CCTV5+体育赛事",
             "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/516/288/202204010048_1626679712843_H32_1080.webp",
             "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV6电影",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=1de4f23bf809b7fb8cf3cc45908ad1ca&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261215041704&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=39.103.155.149&SecurityKey=20261215041704&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6261169bc5c5505bd0864df592b40a48&ddCalcu=8642va6a01b41ab6299b5cf5dc45658005db&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV6电影",
-            "tvg-name": "CCTV6电影",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/872/202204010054_1626679914432_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV7国防军事",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv7hd/51/index.m3u8?msisdn=f927bd0feea8a02eecef4ae00cd8d928&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261215041704&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=39.103.155.149&SecurityKey=20261215041704&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=62ac68a8789e2d3dee0c6834f4b1c1db&ddCalcu=b6d2v1aaccd16ab84af84738896ec20de3ed&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV7国防军事",
-            "tvg-name": "CCTV7国防军事",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/622/202204010054_1626680119210_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV8电视剧",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=f9e5d2686886cbf75cd1faf2a1c4940f&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261215041704&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=8.142.213.0&SecurityKey=20261215041704&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e167fd645bc6868302de7aaa1f15607d&ddCalcu=de71v06a67b5fa1df614a5abac76e8d62803&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV8电视剧",
-            "tvg-name": "CCTV8电视剧",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/868/202204010049_1626677150014_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV9纪录",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv9hd/51/index.m3u8?msisdn=9aca68f6f71b5ee1e47da153de026c39&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261215041704&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=8.142.213.0&SecurityKey=20261215041704&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9387f1f61cab83cf8ce46cbf26373729&ddCalcu=9923v78a37d7fa316f26f1bcca6b48e3cc8f&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV9纪录",
-            "tvg-name": "CCTV9纪录",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/624/202603081600_1772956792519_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV10科教",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=97bfe4a02457f2dd0dff21a0828982fb&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261215041705&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=8.142.213.0&SecurityKey=20261215041705&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d92a5b4ac7395263b624b5043967769b&ddCalcu=bd99v62a7ay75a6b943a4c0753b9452266b3&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV10科教",
-            "tvg-name": "CCTV10科教",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/874/202204010054_1626677767922_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV11戏曲",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cctv11hd/51/20200103/index.m3u8?msisdn=cab39fe54e8b33f102053c6f2dc5e8f9&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261215041705&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=8.142.213.0&SecurityKey=20261215041705&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7a97d141cc6ccfbffd86a80fb7a983ea&ddCalcu=a7eav39a87z9daa174b1fc0c86ac6c8fdbff&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV11戏曲",
-            "tvg-name": "CCTV11戏曲",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/988/610/202204010054_1626677922732_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV12社会与法",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv12hd/51/index.m3u8?msisdn=dd2e970276c58f491192f0fd2eab03e4&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261215041705&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=8.142.213.0&SecurityKey=20261215041705&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f04a1de595789549d10cce5b70ff51d0&ddCalcu=0fd0v14a5adf1afd0e75b955e7c8c90514d9&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV12社会与法",
-            "tvg-name": "CCTV12社会与法",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/627/202204010053_1626678108629_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV13新闻",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctv13/2000/index.m3u8?msisdn=99e7a9e3faec26f009ebd24f87250808&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261215041705&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=39.103.155.149&SecurityKey=20261215041705&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c7e75b5c19bf25ca761949ede77aa7ea&ddCalcu=ace7v7eaa7ya5a7b75ecd1e99b4f92156c7a&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV13新闻",
-            "tvg-name": "CCTV13新闻",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/208/864/202204010051_2202208864_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV14少儿",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv14hd/2000/index.m3u8?msisdn=8a174d3241a6b5d41b21795d256fe172&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261215041705&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=8.142.213.0&SecurityKey=20261215041705&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e6124a90d32cd6ed4bdf9ee663d78a31&ddCalcu=1e36va1a82y74ada39606de3e29cfdd6be4d&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV14少儿",
-            "tvg-name": "CCTV14少儿",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/875/202204010054_1626678147073_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV15音乐",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=ccf2bc303b4c9c0e6d0281bf5ca8d0a2&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261215041707&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=8.142.213.0&SecurityKey=20261215041707&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c0e31fa072d85d99ef51cba55c8f5851&ddCalcu=1c50v8ea53af1a8fca5057a2bdc8155df9e9&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV15音乐",
-            "tvg-name": "CCTV15音乐",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/628/202204010054_1626678245130_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV17农业农村",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv17hd/51/index.m3u8?msisdn=8dfc2536b600ff0e034fa9bbe50ca929&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261215041707&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=39.103.155.149&SecurityKey=20261215041707&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1b6f44936480caa09d99712eeed2348a&ddCalcu=a18bv46a3fa24ad4e9e3e62418709c9ada90&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV17农业农村",
-            "tvg-name": "CCTV17农业农村",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/631/202204010052_1626678428060_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV4欧洲",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4ouhd/51/index.m3u8?msisdn=e7652b5c0b25da34fcd3624e5a6acc76&mdspid=&spid=699004&netType=0&sid=2200179315&pid=2028597139&timestamp=20261215041707&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807419&ParentNodeID=-99&assertID=2200179315&client_ip=39.103.155.149&SecurityKey=20261215041707&promotionId=&mvid=2200179315&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=63640e4865c87788f1d6f9a0252df4bb&ddCalcu=b6b3v46af4yd0a2e542806a59cf867d718f8&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV4欧洲",
-            "tvg-name": "CCTV4欧洲",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/315/202204010055_1626831010992_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CCTV4美洲",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4meihd/51/index.m3u8?msisdn=6bffd6dd83f849a5317b0640bd480271&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261215041707&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=8.142.213.0&SecurityKey=20261215041707&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c79fdcab2de5c874c3fb32ec5d49e185&ddCalcu=5c87v19aefy9da4cda5bc2ed2e35bcf837c4&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CCTV4美洲",
-            "tvg-name": "CCTV4美洲",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/344/202204010055_1626830746239_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CGTN外语纪录",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=c6f1bb9017d6ac5c1a391773b810f84b&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261215041707&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=39.103.155.149&SecurityKey=20261215041707&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=14703a2677429217b67db25afd333fbe&ddCalcu=e1b4vf7a30y33a3ad2f6a75724b2d97261b7&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CGTN外语纪录",
-            "tvg-name": "CGTN外语纪录",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/356/202502251602_1740470541608_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CGTN阿拉伯语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=30284f3def2ed6569193944827101cac&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261215041708&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=39.103.155.149&SecurityKey=20261215041708&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d35a7a76a25d8d932d18044ce77f029b&ddCalcu=bd93v25a0abf7a7a77e6ca42450d881dd923&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CGTN阿拉伯语",
-            "tvg-name": "CGTN阿拉伯语",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/303/202502251557_1740470230464_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CGTN西班牙语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=74c6b30d682f2230cd57fe0acb75863f&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261215041708&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=39.103.155.149&SecurityKey=20261215041708&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ef614a088625c4f58edd83e2c1331fcf&ddCalcu=fecfvf6a11y34a3a10c828e63285dcd4ef85&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CGTN西班牙语",
-            "tvg-name": "CGTN西班牙语",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/337/202502251600_1740470437874_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CGTN法语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=8af98510ded368f4b5014249ce48d8d2&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261215041708&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=39.103.155.149&SecurityKey=20261215041708&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=629f1f67cb4e32f82d85c5ae0cab6374&ddCalcu=4672v39a6fyb1aafc607ecab54ce5382df28&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CGTN法语",
-            "tvg-name": "CGTN法语",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/324/202502251559_1740470371334_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CGTN俄语",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=28eab401bbf6168541483a386fc5d21a&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261215041708&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=39.103.155.149&SecurityKey=20261215041708&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dfc9019fe1d2d6a5136c9345e758ce09&ddCalcu=9d0fvecac9y80a5179ef5e413d92cd663a15&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CGTN俄语",
-            "tvg-name": "CGTN俄语",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/332/202502251558_1740470314603_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "老故事",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=daa1a1e4fbee22f3007e08df2638c174&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261215041708&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=8.142.213.0&SecurityKey=20261215041708&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1edd4bb5d87d3f6fef3c113e7f2ab88c&ddCalcu=c18ev8dabdla4a2bfb75ed38171dc33ff6ef&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "老故事",
-            "tvg-name": "老故事",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/002/202405081702_1715158648861_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "发现之旅",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r3/cnr/faxianzhilv/2000/index.m3u8?msisdn=23e2c01311f1b0955e4c7947d0a15e07&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261215041709&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=39.103.155.149&SecurityKey=20261215041709&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e9eb4701d99b0ec42704659d6edd12d3&ddCalcu=3ed9v2ea1bld4ad7e061dd99596b400e7c24&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "发现之旅",
-            "tvg-name": "发现之旅",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/893/202405081702_1715158828498_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CGTN",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctvnews/1000/index.m3u8?msisdn=a9a352b7eac46069361ff532a3e6b0e0&mdspid=&spid=699004&netType=0&sid=2202196407&pid=2028597139&timestamp=20261215041709&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609017205&ParentNodeID=-99&assertID=2202196407&client_ip=8.142.213.0&SecurityKey=20261215041709&promotionId=&mvid=2202196407&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7c989283dc777c3caa5132052afa27f8&ddCalcu=87fcv79a28aa9af2a8235d0c2737175ca3ac&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CGTN",
-            "tvg-name": "CGTN",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/196/407/202204010052_1642124778350_H32_1080.webp",
-            "group-title": "央视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "东方卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=cf9f4f2f7d079ae1002ee9d8b8d27952&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261215041709&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261215041709&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=992c0fbee8632d5593942ef2c66f9b39&ddCalcu=9939vb2a9cwf0a6f6bce2ef8e623429d3595&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "东方卫视",
-            "tvg-name": "东方卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/185/202508040856_5100043384_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "江苏卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=ed611e26e40255683f6d58397501c8b4&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261215041709&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=8.142.213.0&SecurityKey=20261215041709&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1d7bb6a72ef8415470ef35256cd3aef6&ddCalcu=61fdve7aabb3bad6ca67522e5f38f4e10574&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "江苏卫视",
-            "tvg-name": "江苏卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/199/408/202104022140_5100156802_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "广东卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=16fc31e796f2ec4cbb0bd6ac65e29b32&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261215041710&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=8.142.213.0&SecurityKey=20261215041710&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=338d20d2748999ea936df52ff6e6327b&ddCalcu=b373v28a3da62ae06df2f72458f9d9693e9a&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "广东卫视",
-            "tvg-name": "广东卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/428/795/202107191524_2202428795_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "北京卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=bb6344ebae15dfaaab1fcf53adf06b64&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261215041711&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261215041711&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f6bb34dc619e2e403875444e9ab4091a&ddCalcu=af16v9ba0bw43ab4ad9ce641494e527e8430&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "北京卫视",
-            "tvg-name": "北京卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/306/202512091630_1765269008692_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "辽宁卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=446e665240dc1c0adca97dcdb9746990&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261215041711&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=39.103.155.149&SecurityKey=20261215041711&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=57f5d62bc2d6cdbcf6463ee88e0a12fd&ddCalcu=d5f7v2fa15xada06e28b8ce2ed366c4d6bfc&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "辽宁卫视",
-            "tvg-name": "辽宁卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/198/202509221600_5101043014_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "河北卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=4dd6bd71b04c5a7fe3b58242559c1d6f&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261215041711&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261215041711&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=57f2e52433dd0f88caa58a97e54bd775&ddCalcu=5577v7fad2cbea4552e47393ad8d50afa8c8&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "河北卫视",
-            "tvg-name": "河北卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/316/202512310003_1766556161260_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "江西卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=5fb7a3a85eae2ead97de5d49c6d3210d&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261215041711&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261215041711&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8ae6e4cd7df4511c37359a8cc8ec1c0c&ddCalcu=c80avcea16yceae48ccdc78daf945531713c&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "江西卫视",
-            "tvg-name": "江西卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/492/202303201551_1658134104486_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "河南卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=ccf9be7bee8e2ecc761ae6e399b1fd21&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261215041711&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261215041711&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f99ee81e8c877d79e92d9a473185423d&ddCalcu=df39v29a4ea5ea88113e784ca897d72d97e9&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "河南卫视",
-            "tvg-name": "河南卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/585/202304031400_1679994692427_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "陕西卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=dda96c1c7251429cdb8e9ab065a57f9f&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261215041712&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=39.103.155.149&SecurityKey=20261215041712&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8c05bec76d9e93b0a275da09567ca200&ddCalcu=080cv20aa5kcba7e6c57960da9de59732ba0&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "陕西卫视",
-            "tvg-name": "陕西卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/020/475/202207191732_1658131370190_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "大湾区卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=adddb875158e65af0afb5b1f4529a1ce&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261215041712&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261215041712&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4d1169a4ad6eb1cf2664f44d1ad15484&ddCalcu=448dv41a51w16ad9aa14da4d46fe4b616c2f&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "大湾区卫视",
-            "tvg-name": "大湾区卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/322/852/202304081513_1677570739176_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "湖北卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=f4a8652d3b236d9bc891326d9867c650&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261215041712&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261215041712&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8803806fa42b8c205d01a3a2f2862a2b&ddCalcu=b828va0a23y68a8026ff2aa432ab180cd250&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "湖北卫视",
-            "tvg-name": "湖北卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/163/202501231715_1658138615859_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "吉林卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=6648c55cd201fad74edbeae9095ea69f&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261215041712&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261215041712&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dd962ed9b8071090f6a38e5666ead97b&ddCalcu=bd7dv99ad6za2aee6d696b58e08731a069f0&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "吉林卫视",
-            "tvg-name": "吉林卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/164/202501231715_1658138733016_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "青海卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=b70b9150d0e15a2af0e8e26d425c93b3&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261215041712&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261215041712&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5118e90715e495e73b9d8a18ee1e275d&ddCalcu=d551v71a28zeea19e0e78115ae84d995be37&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "青海卫视",
-            "tvg-name": "青海卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/166/202501231715_1658138545016_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "东南卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/dongnanws/51/20230724/index.m3u8?msisdn=bc828c893c421629652e8807574076cd&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261215041713&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=39.103.155.149&SecurityKey=20261215041713&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=69760c9b0a29c47f095a28f99c323caf&ddCalcu=f6a9vc7a36k20a3cc99b90fa8229ac54970f&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "东南卫视",
-            "tvg-name": "东南卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/182/202507151427_1744624877917_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "海南卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=d1b11f6a55cba320b27749e5c3f845c7&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261215041713&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=39.103.155.149&SecurityKey=20261215041713&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7a8f098d2ff36cb29290cb54e3e2bcb0&ddCalcu=07bavc8abfz20ae938ed425fbfc3069c2b92&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "海南卫视",
-            "tvg-name": "海南卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/165/202501231715_1658138869802_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "中国农林卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zgnlws/51/20250804/index.m3u8?msisdn=760859e28ab93663e915f1d1577c8157&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261215041713&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=39.103.155.149&SecurityKey=20261215041713&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=75f1b66f25318e2830ddb79d395296f1&ddCalcu=17f5v6fa91k2ba56963fd29573b1d8de0238&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "中国农林卫视",
-            "tvg-name": "中国农林卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/186/202508051621_1754370274934_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "兵团卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=c2b0bd2a241c671a19bcb84bbf98cf0c&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261215041714&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261215041714&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9bf6e4bbd0cb07ac7954c3ee92be85c8&ddCalcu=89cbv5fa86deeab42b9bede03ccb40579a7c&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "兵团卫视",
-            "tvg-name": "兵团卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/192/202607201552_1784533969668_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "宁夏卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=fc0034146e610d69d55eef59dddb24eb&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261215041715&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=39.103.155.149&SecurityKey=20261215041715&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5ada27da69035bb27236ba1f3e07279d&ddCalcu=d59av7da2az72a07ed3af619a0b3653b2b72&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "宁夏卫视",
-            "tvg-name": "宁夏卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/262/202510241641_1658131953051_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "三沙卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=8f4cac413538501e2a134792fd1f93f9&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261215041715&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=8.142.213.0&SecurityKey=20261215041715&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7ea2af3904166273569cf48039fdcb23&ddCalcu=372evbaac2xdaaff9339008441f6c6926753&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "三沙卫视",
-            "tvg-name": "三沙卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/307/202512081329_1764320715088_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "黑龙江卫视",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=559304dc1442047102990fcb8e93088a&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261215041715&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=39.103.155.149&SecurityKey=20261215041715&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=970283b6c85b78fd92da2b41c92fb451&ddCalcu=1957v40ab2lf8a239bc61c48b52ba7d82f9d&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "黑龙江卫视",
-            "tvg-name": "黑龙江卫视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/409/202607031044_1782985894869_H32_1080.webp",
-            "group-title": "卫视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "上视东方影视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dianshijuhd/1200/index.m3u8?msisdn=5a68412ac81c50a4593295a13b027480&mdspid=&spid=699212&netType=0&sid=5500002274&pid=2028597139&timestamp=20261215041716&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=617290047&ParentNodeID=-99&assertID=5500002274&client_ip=39.103.155.149&SecurityKey=20261215041716&promotionId=&mvid=5100001715&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=06b80aa0f905691968fd4ed89e5f1e21&ddCalcu=1026veba18cf0a5aea908fd9e045d6f98169&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "上视东方影视",
-            "tvg-name": "上视东方影视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/002/274/202105271333_5100001715_2_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "上海第一财经",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=6233c43cfe0d56c085905844b01a162a&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261215041716&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=39.103.155.149&SecurityKey=20261215041716&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=70f636f17d26a8d324f8c50d935299f1&ddCalcu=17f0v9fa96l23a563f91d70d52c68af84d23&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "上海第一财经",
-            "tvg-name": "上海第一财经",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2201/008/312/202209271630_2201008312_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "南京新闻综合频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=d100b9577912a4f78066f08ddacc1c2c&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261215041716&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=8.142.213.0&SecurityKey=20261215041716&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=701761032c93796aa0686a524347b5e5&ddCalcu=57e0v51ab7c76a413043225ca963876906aa&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "南京新闻综合频道",
-            "tvg-name": "南京新闻综合频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/863/202307121521_1689144372702_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "南京教科频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingkj/50/20230719/index.m3u8?msisdn=c18df037ed9917771a87782013880df9&mdspid=&spid=699067&netType=0&sid=5910021865&pid=2028597139&timestamp=20261215041717&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838153729&ParentNodeID=-99&assertID=5910021865&client_ip=39.103.155.149&SecurityKey=20261215041717&promotionId=&mvid=5900006205&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f441c726fde8fdbb8df2c3f25378436c&ddCalcu=cf64v34a41x8ca7732562ffd3ec82ffddb8b&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "南京教科频道",
-            "tvg-name": "南京教科频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/865/202307121700_1689146730747_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "南京十八频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingsb/50/20230719/index.m3u8?msisdn=b87772d34dcf7f20856386e4377ea8e0&mdspid=&spid=699067&netType=0&sid=5910021864&pid=2028597139&timestamp=20261215041718&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=838151753&ParentNodeID=-99&assertID=5910021864&client_ip=8.142.213.0&SecurityKey=20261215041718&promotionId=&mvid=5900006207&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8225c1cfd0d8ca427667899e4dc5abf3&ddCalcu=38f2vb2aa5x5cac1dc4fed909d887c6a6472&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "南京十八频道",
-            "tvg-name": "南京十八频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/864/202307121658_1689146948769_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "江苏城市频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=67ade1675f92627ea66be77c22db64f5&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261215041718&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=8.142.213.0&SecurityKey=20261215041718&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b197e258750e75a44303b9225cf5cd4d&ddCalcu=db41vd9ac7x5eaf2c558272590be37053a44&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "江苏城市频道",
-            "tvg-name": "江苏城市频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/260/508/202104022138_5100186409_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "江苏国际",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=2f8dc1e699c8712f42624c771cb5fb0a&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20261215041719&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=8.142.213.0&SecurityKey=20261215041719&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6cb8791b4c0c0f95ca4d03acd8690af4&ddCalcu=46fcvaba08w97a6981dbc4ac300cd04fa9c5&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "江苏国际",
-            "tvg-name": "江苏国际",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/260/577/202104022139_5100186482_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "江苏教育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=17c4b0737a288850d52357d187a8a788&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261215041720&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=39.103.155.149&SecurityKey=20261215041720&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6896102253482afafdb09ab515d9b2d8&ddCalcu=86d8v29ab6b91ad0521255b3a49802badffa&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "江苏教育",
-            "tvg-name": "江苏教育",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/287/493/202104022139_5101012819_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "江苏影视频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=a747706d7edd82ec9cebba84f1eacdfb&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261215041720&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=8.142.213.0&SecurityKey=20261215041720&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d25c8a6c8394353ac62ad05012091b32&ddCalcu=2d32vb5a1cw98a0a261c085309d4a32563ca&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "江苏影视频道",
-            "tvg-name": "江苏影视频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/260/517/202104022138_5100186424_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "江苏综艺频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jszongyi/600/index.m3u8?msisdn=045da50f566d1881a957b74cd3371199&mdspid=&spid=699067&netType=0&sid=5500260513&pid=2028597139&timestamp=20261215041721&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626065193&ParentNodeID=-99&assertID=5500260513&client_ip=39.103.155.149&SecurityKey=20261215041721&promotionId=&mvid=5100186420&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=447e7737a7d3c05aa42c99f5efeb534a&ddCalcu=a444v37a5edb7ae7f3e75af79d93cc2045aa&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "江苏综艺频道",
-            "tvg-name": "江苏综艺频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/260/513/202104022039_5100186420_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "公共新闻频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=23901fa38d1f785834eeba24a18af7e9&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261215041721&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=39.103.155.149&SecurityKey=20261215041721&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c448bf9a72798446f786ddfe54eb779d&ddCalcu=dc94v74a78wbbaef495ae7f2d7d9688474f6&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "公共新闻频道",
-            "tvg-name": "公共新闻频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/260/520/202104022138_5100186429_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "盐城新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ycxwzh/51/20250604/index.m3u8?msisdn=ea50f2fcfccdb8315aef4d8babf52f30&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261215041722&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=39.103.155.149&SecurityKey=20261215041722&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5360c1745eeda0b5bff023879ac31991&ddCalcu=1593v96a10k3cac1a794758e3e2d0af0fbb5&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "盐城新闻综合",
-            "tvg-name": "盐城新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/360/202212301654_5102012617_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "淮安新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=1fba5e6995fad34f8b5983ba64f15d72&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261215041723&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=8.142.213.0&SecurityKey=20261215041723&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8950c3fb45f80ca0ce412146730814b9&ddCalcu=98b9v45a10k8ca033f7b64451f28104ceac0&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "淮安新闻综合",
-            "tvg-name": "淮安新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/363/202104022141_5102012618_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "泰州新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/tzxinwenzonghe/600/index.m3u8?msisdn=d8f6cf040f137301578029eeffe8dc30&mdspid=&spid=699067&netType=0&sid=5500469354&pid=2028597139&timestamp=20261215041723&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731818&ParentNodeID=-99&assertID=5500469354&client_ip=8.142.213.0&SecurityKey=20261215041723&promotionId=&mvid=5102012615&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a75b59f93bb30f99b7f14e7e917c700f&ddCalcu=fa07v05a7bkc5a791f99e37beb4310ff79b9&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "泰州新闻综合",
-            "tvg-name": "泰州新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/354/202104071213_5102012615_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "连云港新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=d94624c9ae4b9118f3fb62891fd5fdd7&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261215041724&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=39.103.155.149&SecurityKey=20261215041724&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=93f3e530f5c9ee82a41dda75327e791b&ddCalcu=b913v9fa73xeea7523305f75acd9de1e48a2&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "连云港新闻综合",
-            "tvg-name": "连云港新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/369/202104022140_5102012621_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "宿迁新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/sqxinwenzonghe/600/index.m3u8?msisdn=2fca5e7aac6daeebecd5495a708f2fdc&mdspid=&spid=699067&netType=0&sid=5500469357&pid=2028597139&timestamp=20261215041725&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731832&ParentNodeID=-99&assertID=5500469357&client_ip=8.142.213.0&SecurityKey=20261215041725&promotionId=&mvid=5102012616&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e1d5ccf6ba6e8701b27d441c935071c5&ddCalcu=5ec1v1da75k0ca5c3f96cb1a464ed87720b1&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "宿迁新闻综合",
-            "tvg-name": "宿迁新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/357/202104022141_5102012616_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "徐州新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=f7adbeab71bf2418fc57af940218914a&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261215041725&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=39.103.155.149&SecurityKey=20261215041725&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=95b0aa85f5a422a74d76bda5e51635f8&ddCalcu=89f5v5ba30x6aa1a58e55fa5dab46272da47&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "徐州新闻综合",
-            "tvg-name": "徐州新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/368/202104022141_5102012620_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "优漫卡通频道",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=6bb63d0859efd73cf23adc4eaf391870&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261215041726&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=39.103.155.149&SecurityKey=20261215041726&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=505078467ae8b9c869f8c731cff518e7&ddCalcu=75e0v85a10x57af8f4c6173a7ec88bf99c68&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "优漫卡通频道",
-            "tvg-name": "优漫卡通频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/260/553/202104022139_5100186455_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "南通新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ntxwzh/51/20250604/index.m3u8?msisdn=f3eb0314885f6b0fa25003ea500c4457&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261215041726&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=8.142.213.0&SecurityKey=20261215041726&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5dab0b2dd0d22bdd1e4f79cd65b3159b&ddCalcu=b59dv5aa1bl30abb526dddc09d72f24bed1d&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "南通新闻综合",
-            "tvg-name": "南通新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/178/202506121842_1749617000499_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "宜兴新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/yxxwzh/51/20250604/index.m3u8?msisdn=df194c7b72b94ccc91cddd29f43fa0dc&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261215041726&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=8.142.213.0&SecurityKey=20261215041726&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=aa0cad4b06c9caeb206e192b1cf3ce65&ddCalcu=5a6ave0accl3aafdc41bb0269c19ec6a0e2b&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "宜兴新闻综合",
-            "tvg-name": "宜兴新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/179/202506121843_1749617094510_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "溧水新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/wxxwzh/51/20250604/index.m3u8?msisdn=c8ddcfb3d30a7f2fdb62b791a79b2fd0&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261215041726&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=8.142.213.0&SecurityKey=20261215041726&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1a427b0622f7d1f1d52ca79ca2fd8267&ddCalcu=716av24a82bd7afb20a6c2927fa7cd215fd1&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "溧水新闻综合",
-            "tvg-name": "溧水新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/349/202506201638_1750408486645_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "陕西银龄频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxylpd/51/20250804/index.m3u8?msisdn=b95a6e7895ad194200cc2be808d63a07&mdspid=&spid=600572&netType=0&sid=5910022191&pid=2028597139&timestamp=20261215041727&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909362&ParentNodeID=-99&assertID=5910022191&client_ip=8.142.213.0&SecurityKey=20261215041727&promotionId=&mvid=5900006714&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e211121dd8816db896c0b6e1e3038c2b&ddCalcu=be22vc1a81b31a0231ed1de868b106cd6b98&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "陕西银龄频道",
-            "tvg-name": "陕西银龄频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/191/202508051746_1754371397446_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "陕西都市青春频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxdsqc/51/20250804/index.m3u8?msisdn=369ae6e61dfae36842419e3b6cc94e73&mdspid=&spid=600572&netType=0&sid=5910022190&pid=2028597139&timestamp=20261215041727&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909358&ParentNodeID=-99&assertID=5910022190&client_ip=8.142.213.0&SecurityKey=20261215041727&promotionId=&mvid=5900006713&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e9221822782760206d4814b1c8beead7&ddCalcu=7ed9va2ae2be1ab882c217b842178640d260&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "陕西都市青春频道",
-            "tvg-name": "陕西都市青春频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/190/202508051746_1754371284700_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "陕西体育休闲频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxtyxx/51/20250804/index.m3u8?msisdn=4f576f44f0817fa467c46170897932a3&mdspid=&spid=600572&netType=0&sid=5910022189&pid=2028597139&timestamp=20261215041727&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909356&ParentNodeID=-99&assertID=5910022189&client_ip=39.103.155.149&SecurityKey=20261215041727&promotionId=&mvid=5900006712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1e2b8ae5ac9cc3f99235e7dfa0514995&ddCalcu=519ev92a4bb18a5a0ea5fadc79ec5c332f99&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "陕西体育休闲频道",
-            "tvg-name": "陕西体育休闲频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/189/202512011438_1764571080735_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "陕西秦腔频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxqqpd/51/20250804/index.m3u8?msisdn=79b19fe4d917e2962687f2e89fc02636&mdspid=&spid=600572&netType=0&sid=5910022188&pid=2028597139&timestamp=20261215041728&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909303&ParentNodeID=-99&assertID=5910022188&client_ip=39.103.155.149&SecurityKey=20261215041728&promotionId=&mvid=5900006711&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ac6c8f9faf77afdaa632fbfd6c570262&ddCalcu=2a6cv26a0cb78a5fc96fdaffb7f72a3f6daa&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "陕西秦腔频道",
-            "tvg-name": "陕西秦腔频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/188/202508051741_1754370560985_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "陕西新闻资讯频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sxxwzx/51/20250804/index.m3u8?msisdn=957674004b462231acfa389fb47356be&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261215041728&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=8.142.213.0&SecurityKey=20261215041728&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=77a58743efbba8cb2c25da05f612645d&ddCalcu=d757v4aa65a28a1764f35e0fabdb5a28cc2b&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "陕西新闻资讯频道",
-            "tvg-name": "陕西新闻资讯频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/187/202512011439_1764571160925_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "财富天下",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cftx/51/20250804/index.m3u8?msisdn=6587ba2f13dfe0ace23accfa50746bce&mdspid=&spid=600697&netType=0&sid=5910022193&pid=2028597139&timestamp=20261215041729&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923159&ParentNodeID=-99&assertID=5910022193&client_ip=39.103.155.149&SecurityKey=20261215041729&promotionId=&mvid=5900006715&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=49aac0099b69330f9a005cc30b171fd1&ddCalcu=14d9vfaa1ad7ca10b00939cbc6590303a09f&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "财富天下",
-            "tvg-name": "财富天下",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/193/202508061552_1754385779498_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "镇江新闻综合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=7e96d4de9299068494d0b2d5d3c5a941&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261215041729&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=8.142.213.0&SecurityKey=20261215041729&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9d70d40a13c3f090eaeabf0d60039c1d&ddCalcu=d91dvc7a90x3da04006ad103fcb3afe0a9e0&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "镇江新闻综合",
-            "tvg-name": "镇江新闻综合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/469/365/202104022141_5102012619_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "广东珠江频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/szxwzh/51/20250604/index.m3u8?msisdn=5402b7106123a6917f006cdd91882c6a&mdspid=&spid=600697&netType=0&sid=5910022410&pid=2028597139&timestamp=20261215041729&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731952&ParentNodeID=-99&assertID=5910022410&client_ip=39.103.155.149&SecurityKey=20261215041729&promotionId=&mvid=5102012610&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3738111de7a6c4cbf41cdff46b9cac00&ddCalcu=0307vc3aa8lc1a91b16d4ef7fad6cc144cfb&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "广东珠江频道",
-            "tvg-name": "广东珠江频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/410/202607031111_1782985700437_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "吉林生活频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlshpd/51/20261014/index.m3u8?msisdn=195041dbae382236c0851fd08a8c0a22&mdspid=&spid=600572&netType=0&sid=5910022519&pid=2028597139&timestamp=20261215041729&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553133&ParentNodeID=-99&assertID=5910022519&client_ip=8.142.213.0&SecurityKey=20261215041729&promotionId=&mvid=5900006890&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=749f519f941d219f0e4e9dabfb674808&ddCalcu=8704v89a4fd75a61b9ffb9a4d19de241e90f&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "吉林生活频道",
-            "tvg-name": "吉林生活频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/519/202610192014_1792143470836_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "吉林综艺文化频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlzywhpd/51/20261014/index.m3u8?msisdn=68d0304d94f0b281adfe31738642a862&mdspid=&spid=600572&netType=0&sid=5910022520&pid=2028597139&timestamp=20261215041730&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553163&ParentNodeID=-99&assertID=5910022520&client_ip=39.103.155.149&SecurityKey=20261215041730&promotionId=&mvid=5900006893&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0416d578939585df02ec93f65e63eeea&ddCalcu=a0e4ve1ae6d3da65e75869f33995c8e52d0f&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "吉林综艺文化频道",
-            "tvg-name": "吉林综艺文化频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/520/202610192015_1792143556302_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "吉林乡村频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlxcpd/51/20261014/index.m3u8?msisdn=608bee5f8222def5140ccb8381726d13&mdspid=&spid=600572&netType=0&sid=5910022521&pid=2028597139&timestamp=20261215041730&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553176&ParentNodeID=-99&assertID=5910022521&client_ip=8.142.213.0&SecurityKey=20261215041730&promotionId=&mvid=5900006891&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b166fb029e4774a24c23606ba81cfc55&ddCalcu=5b51vc6af6dcfa1b80a2b96e04673724ca42&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "吉林乡村频道",
-            "tvg-name": "吉林乡村频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/521/202610192015_1792143300342_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "吉林影视频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jlyspd/51/20261014/index.m3u8?msisdn=23ad70355a87fda45bb15c645c05161b&mdspid=&spid=600572&netType=0&sid=5910022522&pid=2028597139&timestamp=20261215041730&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553184&ParentNodeID=-99&assertID=5910022522&client_ip=39.103.155.149&SecurityKey=20261215041730&promotionId=&mvid=5900006892&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7eef7d3ec487cfc0b232e814d622f3df&ddCalcu=f7dev3eaffd27a2d63de4c1488e72c3f2cb0&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "吉林影视频道",
-            "tvg-name": "吉林影视频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/522/202610192016_1792143524269_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "吉林都市频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jldspd/51/20261014/index.m3u8?msisdn=f5b5c0cd11f10a3383baba939a7f776e&mdspid=&spid=600572&netType=0&sid=5910022523&pid=2028597139&timestamp=20261215041730&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968553190&ParentNodeID=-99&assertID=5910022523&client_ip=8.142.213.0&SecurityKey=20261215041730&promotionId=&mvid=5900006889&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=130938a12d4d8befd3c319670e12e3af&ddCalcu=f1a3v30ae9d23a18ea01726d941d38cb3edf&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "吉林都市频道",
-            "tvg-name": "吉林都市频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/523/202610192016_1792143352629_H32_1080.webp",
-            "group-title": "地方",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "赛事最经典",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/saishijingdian/51/20250514/index.m3u8?msisdn=ddf38e4ac1fc04f80e7179f8dd4cc806&mdspid=&spid=699004&netType=0&sid=5500592947&pid=2028597139&timestamp=20261215041730&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=646596895&ParentNodeID=-99&assertID=5500592947&client_ip=8.142.213.0&SecurityKey=20261215041730&promotionId=&mvid=5101034296&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=464a0b9b71f0faec2525f894e0efa252&ddCalcu=2456v24aaakf0aeb09eb47918ff05f2a5e2c&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "赛事最经典",
-            "tvg-name": "赛事最经典",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/592/947/202204010047_5101034296_H32_1080.webp",
-            "group-title": "体育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "体坛名栏汇",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/titanminglan/51/20250514/index.m3u8?msisdn=b535a2c33dfb16a42b3e7297fa72006e&mdspid=&spid=699004&netType=0&sid=5500315687&pid=2028597139&timestamp=20261215041731&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629943305&ParentNodeID=-99&assertID=5500315687&client_ip=8.142.213.0&SecurityKey=20261215041731&promotionId=&mvid=5101034219&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3d2150c4bd63cb71ce2518d7536411b3&ddCalcu=33bdv12a11b45a603c547bdd86135c2be7c1&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "体坛名栏汇",
-            "tvg-name": "体坛名栏汇",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/315/687/202204010048_5101034219_H32_1080.webp",
-            "group-title": "体育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "四海钓鱼",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r4/peoplecn/shdiaoyu/1200/index.m3u8?msisdn=98ae2416b00922e5ef522098016cb6bc&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261215041731&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=8.142.213.0&SecurityKey=20261215041731&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f88c8fb571610709f22c1cda2d2e7b8c&ddCalcu=cf88vb8a7cle8a2fdb25a7d1c611c02720f9&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "四海钓鱼",
-            "tvg-name": "四海钓鱼",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/184/202508040856_5100132656_H32_1080.webp",
-            "group-title": "体育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "24小时城市联赛轮播台",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/51/20240603/index.m3u8?msisdn=5c5a1f4d03e2362305343c557463115f&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261215041731&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=39.103.155.149&SecurityKey=20261215041731&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b4f5c6dd8df425a665cc2ad882b14de5&ddCalcu=5be4vdfa45l1cab62d8d88ddaf24c2c55a66&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "24小时城市联赛轮播台",
-            "tvg-name": "24小时城市联赛轮播台",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/136/202509241340_1758692392561_H32_1080.webp",
-            "group-title": "体育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "武术世界",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/wssj/51/20250915/index.m3u8?msisdn=fee7084b92840e2bc2cf9ea67edd879a&mdspid=&spid=600697&netType=0&sid=5910022201&pid=2028597139&timestamp=20261215041732&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=958475359&ParentNodeID=-99&assertID=5910022201&client_ip=39.103.155.149&SecurityKey=20261215041732&promotionId=&mvid=5900006724&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=989f4cd7dfb390dbc21233855fdccbcf&ddCalcu=f9c8vb9acfbc4adcfd575d8f3b3329102dcb&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "武术世界",
-            "tvg-name": "武术世界",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/201/202509251348_1758698474363_H32_1080.webp",
-            "group-title": "体育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "快乐垂钓",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmklcd/51/20251225/index.m3u8?msisdn=8df6e590353bbe7c7f2b62ad24d161fc&mdspid=&spid=600603&netType=0&sid=5910022317&pid=2028597139&timestamp=20261215041732&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961930263&ParentNodeID=-99&assertID=5910022317&client_ip=39.103.155.149&SecurityKey=20261215041732&promotionId=&mvid=5900006783&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1cb73c03a77ebe8a0e7ba2241702e88f&ddCalcu=f18cv8bae7a23a0c70134a2727aebb7ee80a&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "快乐垂钓",
-            "tvg-name": "快乐垂钓",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/317/202512290851_1766567876635_H32_1080.webp",
-            "group-title": "体育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "建党105周年巡礼",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002413/51/20210706/index.m3u8?msisdn=262eba37f8bc6d1562417e4fb0051109&mdspid=&spid=800033&netType=0&sid=5910019527&pid=2028597139&timestamp=20261215041732&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713600957&ParentNodeID=-99&assertID=5910019527&client_ip=8.142.213.0&SecurityKey=20261215041732&promotionId=&mvid=5900002443&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1562235555c86da1f061e13a866e6261&ddCalcu=1165v26a62le2a636585a5351ce8166d0af1&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "建党105周年巡礼",
-            "tvg-name": "建党105周年巡礼",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/019/527/202606181400_1781762407477_H32_1080.webp",
-            "group-title": "影视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "经典香港电影",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/virtuallive/5100180869/150/index.m3u8?msisdn=886e839b16fa663c9812a137ed8dd3d7&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261215041732&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=39.103.155.149&SecurityKey=20261215041732&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=368896aaa54eb0591e0f7b4c563e0e12&ddCalcu=2316ve8a08be9a366a5aca45b47efb00e519&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "经典香港电影",
-            "tvg-name": "经典香港电影",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/242/089/202508211805_1755769511908_H32_1080.webp",
-            "group-title": "影视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "新片放映厅",
-          "url": "http://gslbmgsplive.miguvideo.com/wd-virtuallive5100030975-150/index.m3u8?msisdn=db4e6e0287ad9e88e376312987066fe0&mdspid=&spid=800033&netType=0&sid=5500035175&pid=2028597139&timestamp=20261215041733&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=619495952&ParentNodeID=-99&assertID=5500035175&client_ip=39.103.155.149&SecurityKey=20261215041733&promotionId=&mvid=5100030975&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4499039eb7638dc0a3afcaed60354fcd&ddCalcu=d4c4vf9a49l50a33096edbe7a6c3f8ad3ca0&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "新片放映厅",
-            "tvg-name": "新片放映厅",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/035/175/202405061742_1714988159903_H32_1080.webp",
-            "group-title": "影视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CHC影迷电影",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/chcymdy/51/20250415/index.m3u8?msisdn=407fbcd130a701ff28e721e5281bca7f&mdspid=&spid=699004&netType=0&sid=5910022176&pid=2028597139&timestamp=20261215041733&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=952383261&ParentNodeID=-99&assertID=5910022176&client_ip=39.103.155.149&SecurityKey=20261215041733&promotionId=&mvid=5900006704&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=decf27037306614fbb5b20b9fad1ae5b&ddCalcu=bd5evecaafa12ad7a0f397b30026b651b4bf&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CHC影迷电影",
-            "tvg-name": "CHC影迷电影",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/176/202504161629_1744788999453_H32_1080.webp",
-            "group-title": "影视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "和美乡途轮播台",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002411/51/20210706/index.m3u8?msisdn=f26a10aab692e5431fcf780ce91dcb73&mdspid=&spid=800033&netType=0&sid=5910019525&pid=2028597139&timestamp=20261215041733&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713591450&ParentNodeID=-99&assertID=5910019525&client_ip=8.142.213.0&SecurityKey=20261215041733&promotionId=&mvid=5900002421&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3dacfcf40a51e659f2e46d7b27acf666&ddCalcu=636dv6aafcycfaac7f24b07ad5614ee625f9&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "和美乡途轮播台",
-            "tvg-name": "和美乡途轮播台",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/019/525/202504151721_1744708812840_H32_1080.webp",
-            "group-title": "影视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "南方影视",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=651fac130c6eca668771117b4da11817&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261215041733&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=8.142.213.0&SecurityKey=20261215041733&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a6d212455da7d7f105374fdf5fed43d7&ddCalcu=7ad6v3da42kd1ae2f455f5ddfa477d375f01&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "南方影视",
-            "tvg-name": "南方影视",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2206/173/738/202304081513_2206173738_H32_1080.webp",
-            "group-title": "影视",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "嘉佳卡通",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=6f986d0ed6628414e4d2533073b8e1bd&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261215041734&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=39.103.155.149&SecurityKey=20261215041734&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7407719968c25bfb752b6ab0f5e3b36f&ddCalcu=f764v30ab7b37ae159f906b8ac62b52b5f7b&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "嘉佳卡通",
-            "tvg-name": "嘉佳卡通",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2206/172/388/202304101530_2206172388_H32_1080.webp",
-            "group-title": "少儿",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "经典动画大集合",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/jingdiandonghua/51/20250514/index.m3u8?msisdn=9e83286e9dcfebf3471df8c9f636b114&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261215041734&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=8.142.213.0&SecurityKey=20261215041734&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a5db598d95b67570aa305a412911b841&ddCalcu=1a45v8dabba15a19982d1945ab560735a7a0&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "经典动画大集合",
-            "tvg-name": "经典动画大集合",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/315/652/202204010055_5101034205_H32_1080.webp",
-            "group-title": "少儿",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CETV1",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv1/51/20240709/index.m3u8?msisdn=cd130c73f507bf79be3068b1046b6642&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261215041734&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=39.103.155.149&SecurityKey=20261215041734&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=aa58a2db8f119dfe779dfc19898d375c&ddCalcu=ca5av75a38ddaa829d8b981fc1f1d99d7f7e&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CETV1",
-            "tvg-name": "CETV1",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/150/202407181432_1721283631491_H32_1080.webp",
-            "group-title": "教育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CETV2",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv2/51/20240709/index.m3u8?msisdn=61f8db913c6156302d26ba8b85445683&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261215041734&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=39.103.155.149&SecurityKey=20261215041734&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ac99c7be47fa45d3e2f97bea014d5a21&ddCalcu=1a2cva9a59adca471b0ea4e7bf7a94f52de3&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CETV2",
-            "tvg-name": "CETV2",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/152/202407181432_1721283782530_H32_1080.webp",
-            "group-title": "教育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "CETV4",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8?msisdn=b15ec8e2e475ccbcb5ee1734ff850e04&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261215041735&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=39.103.155.149&SecurityKey=20261215041735&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dd1fe9fc3ea4e528cca4133e528e1275&ddCalcu=5d7dv21a1fbeea892f5ce33e3a144ea5c2c8&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "CETV4",
-            "tvg-name": "CETV4",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/154/202407181433_1721283870297_H32_1080.webp",
-            "group-title": "教育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "山东教育",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/sdjyws/51/20250915/index.m3u8?msisdn=f05a16e68a0d4afbe3e192b2f7364b4e&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261215041735&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=39.103.155.149&SecurityKey=20261215041735&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=519108bf5b448dd5b62d7cc1ca97f179&ddCalcu=9571v19af1b70a98abcf15cbc474d82d6db5&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "山东教育",
-            "tvg-name": "山东教育",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/199/202509241938_1758698577926_H32_1080.webp",
-            "group-title": "教育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "书画频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmxdm/51/20251225/index.m3u8?msisdn=17fef39a053f5456a096d5b0407e66ff&mdspid=&spid=600603&netType=0&sid=5910022524&pid=2028597139&timestamp=20261215041735&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=968663920&ParentNodeID=-99&assertID=5910022524&client_ip=8.142.213.0&SecurityKey=20261215041735&promotionId=&mvid=5900006894&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9ca3668a25ceb95378a7d4f9db9219ee&ddCalcu=e9ecv9aa13l26a96b8da92f54cde7ba98573&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "书画频道",
-            "tvg-name": "书画频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/524/202610231631_1792472777535_H32_1080.webp",
-            "group-title": "教育",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "新动力量创一流",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002409/51/20210706/index.m3u8?msisdn=54ed6047638f6c80e8ca27e1cd3c1233&mdspid=&spid=800033&netType=0&sid=5910019523&pid=2028597139&timestamp=20261215041735&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=713589837&ParentNodeID=-99&assertID=5910019523&client_ip=39.103.155.149&SecurityKey=20261215041735&promotionId=&mvid=5900002419&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5fc14cd6f7ce484752fa010f18ec4562&ddCalcu=256fv5ca41kc4aec8d16ff071c0ea4f82457&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "新动力量创一流",
-            "tvg-name": "新动力量创一流",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/019/523/202506060000_1749138941378_H32_1080.webp",
-            "group-title": "纪实",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "中华特产",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/zhtc/51/20251103/index.m3u8?msisdn=eff9895b3e7120654682b95586e2e481&mdspid=&spid=600697&netType=0&sid=5910022295&pid=2028597139&timestamp=20261215041736&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=959986618&ParentNodeID=-99&assertID=5910022295&client_ip=39.103.155.149&SecurityKey=20261215041736&promotionId=&mvid=5900006771&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b49168fe0bc97c239bd7afb516745185&ddCalcu=5b84v19a51w46a786f1e50bbfca977dcb293&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "中华特产",
-            "tvg-name": "中华特产",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/295/202511061701_1762241728018_H32_1080.webp",
-            "group-title": "纪实",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "环球旅游",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/hqly/51/20250915/index.m3u8?msisdn=3f8fe2bd269b5dc6cc44b5a1349129ee&mdspid=&spid=600697&netType=0&sid=5910022200&pid=2028597139&timestamp=20261215041736&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=958475356&ParentNodeID=-99&assertID=5910022200&client_ip=8.142.213.0&SecurityKey=20261215041736&promotionId=&mvid=5900006723&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=75dfc4175a05e25d19da591c502e9eb0&ddCalcu=07b5veda9fbeca240157c51a9055aed2951d&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "环球旅游",
-            "tvg-name": "环球旅游",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/200/202509251348_1758698362959_H32_1080.webp",
-            "group-title": "纪实",
-            "catchup": "append",
-            "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
-          }
-        },
-        {
-          "name": "梨园频道",
-          "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/ydcmc/51/20251225/index.m3u8?msisdn=a58704c25aa949482e7da74de8143d72&mdspid=&spid=600697&netType=0&sid=5910022344&pid=2028597139&timestamp=20261215041736&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961930369&ParentNodeID=-99&assertID=5910022344&client_ip=8.142.213.0&SecurityKey=20261215041736&promotionId=&mvid=5900006785&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6617384a376d40a9260c4c288c4e2bc6&ddCalcu=66c6vb1a27be3a48c48a8327c64dc4006a29&sv=10004&ct=android",
-          "options": [],
-          "attrs": {
-            "tvg-id": "梨园频道",
-            "tvg-name": "梨园频道",
-            "tvg-logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/344/202604101045_1774936529944_H32_1080.webp",
-            "group-title": "纪实",
             "catchup": "append",
             "catchup-source": "&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
           }
@@ -21281,27 +19955,542 @@
           "教育",
           "纪实"
         ],
-        "catalogue_channels": 107,
-        "fetched_channels": 104,
+        "catalogue_channels": 108,
+        "fetched_channels": 2,
         "failed_channels": [
+          {
+            "name": "CCTV1综合",
+            "pid": "608807420",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV2财经",
+            "pid": "631780532",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV3综艺",
+            "pid": "624878271",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV4中文国际",
+            "pid": "631780421",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV6电影",
+            "pid": "624878396",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV7国防军事",
+            "pid": "673168121",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV8电视剧",
+            "pid": "624878356",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV9纪录",
+            "pid": "673168140",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV10科教",
+            "pid": "624878405",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV11戏曲",
+            "pid": "667987558",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV12社会与法",
+            "pid": "673168185",
+            "reason": "ReadTimeout"
+          },
+          {
+            "name": "CCTV13新闻",
+            "pid": "608807423",
+            "reason": "ReadTimeout"
+          },
+          {
+            "name": "CCTV14少儿",
+            "pid": "624878440",
+            "reason": "ReadTimeout"
+          },
+          {
+            "name": "CCTV15音乐",
+            "pid": "673168223",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV17农业农村",
+            "pid": "673168256",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV4欧洲",
+            "pid": "608807419",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CCTV4美洲",
+            "pid": "608807416",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CGTN外语纪录",
+            "pid": "609006487",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CGTN阿拉伯语",
+            "pid": "609154345",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CGTN西班牙语",
+            "pid": "609006450",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CGTN法语",
+            "pid": "609006476",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CGTN俄语",
+            "pid": "609006446",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "老故事",
+            "pid": "884121956",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "发现之旅",
+            "pid": "624878970",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CGTN",
+            "pid": "609017205",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "东方卫视",
+            "pid": "651632648",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "江苏卫视",
+            "pid": "623899368",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "广东卫视",
+            "pid": "608831231",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "北京卫视",
+            "pid": "630287636",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "辽宁卫视",
+            "pid": "630291707",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "河北卫视",
+            "pid": "962042070",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "江西卫视",
+            "pid": "783847495",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "河南卫视",
+            "pid": "790187291",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "陕西卫视",
+            "pid": "738910838",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "大湾区卫视",
+            "pid": "608917627",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "湖北卫视",
+            "pid": "947472496",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "吉林卫视",
+            "pid": "947472500",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "青海卫视",
+            "pid": "947472506",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "东南卫视",
+            "pid": "849116810",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "海南卫视",
+            "pid": "947472502",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
           {
             "name": "海峡卫视",
             "pid": "849119120",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "中国农林卫视",
+            "pid": "956904896",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "兵团卫视",
+            "pid": "956923145",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "宁夏卫视",
+            "pid": "738910535",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "重庆卫视",
             "pid": "738910914",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "三沙卫视",
+            "pid": "961023778",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "黑龙江卫视",
+            "pid": "738906901",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "上视新闻综合",
+            "pid": "651632657",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "上视东方影视",
+            "pid": "617290047",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "上海第一财经",
+            "pid": "608780988",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "南京新闻综合频道",
+            "pid": "838109047",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "南京教科频道",
+            "pid": "838153729",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "南京十八频道",
+            "pid": "838151753",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "体育休闲频道",
             "pid": "626064707",
-            "reason": "未返回播放地址（业务码 403，节目播出调整，换个内容看看吧！）"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "江苏城市频道",
+            "pid": "626064714",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "江苏国际",
+            "pid": "626064674",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "江苏教育",
+            "pid": "628008321",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "江苏影视频道",
+            "pid": "626064697",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "江苏综艺频道",
+            "pid": "626065193",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "公共新闻频道",
+            "pid": "626064693",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "盐城新闻综合",
+            "pid": "639731825",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "淮安新闻综合",
+            "pid": "639731826",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "泰州新闻综合",
+            "pid": "639731818",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "连云港新闻综合",
+            "pid": "639731715",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "宿迁新闻综合",
+            "pid": "639731832",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "徐州新闻综合",
+            "pid": "639731747",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "优漫卡通频道",
+            "pid": "626064703",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "南通新闻综合",
+            "pid": "955227985",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "宜兴新闻综合",
+            "pid": "955227996",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "溧水新闻综合",
+            "pid": "639737327",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "陕西银龄频道",
+            "pid": "956909362",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "陕西都市青春频道",
+            "pid": "956909358",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "陕西体育休闲频道",
+            "pid": "956909356",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "陕西秦腔频道",
+            "pid": "956909303",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "陕西新闻资讯频道",
+            "pid": "956909289",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "财富天下",
+            "pid": "956923159",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "镇江新闻综合",
+            "pid": "639731783",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "广东珠江频道",
+            "pid": "639731952",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "吉林生活频道",
+            "pid": "968553133",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "吉林综艺文化频道",
+            "pid": "968553163",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "吉林乡村频道",
+            "pid": "968553176",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "吉林影视频道",
+            "pid": "968553184",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "吉林都市频道",
+            "pid": "968553190",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "赛事最经典",
+            "pid": "646596895",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "体坛名栏汇",
+            "pid": "629943305",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "四海钓鱼",
+            "pid": "637444975",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "24小时城市联赛轮播台",
+            "pid": "915512915",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "武术世界",
+            "pid": "958475359",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "快乐垂钓",
+            "pid": "961930263",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "建党105周年巡礼",
+            "pid": "713600957",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "经典香港电影",
+            "pid": "625703337",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "新片放映厅",
+            "pid": "619495952",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CHC影迷电影",
+            "pid": "952383261",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "和美乡途轮播台",
+            "pid": "713591450",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "南方影视",
+            "pid": "614961829",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "嘉佳卡通",
+            "pid": "614952364",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "经典动画大集合",
+            "pid": "629942219",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CETV1",
+            "pid": "923287154",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CETV2",
+            "pid": "923287211",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "CETV4",
+            "pid": "923287339",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "山东教育",
+            "pid": "609154353",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "书画频道",
+            "pid": "968663920",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "新动力量创一流",
+            "pid": "713589837",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "中华特产",
+            "pid": "959986618",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "环球旅游",
+            "pid": "958475356",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+          },
+          {
+            "name": "梨园频道",
+            "pid": "961930369",
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-14T20:17:36+00:00"
+        "fetched_at": "2026-12-15T11:18:58+00:00"
       }
     }
   }
