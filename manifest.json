@@ -817,8 +817,8 @@
       "groups": {
         "央视": 2
       },
-      "bytes": 2002,
-      "sha256": "63d199a61db9fd503f3b82f69a33008ba7327a94e309efa9462d7a405b7b2cf2",
+      "bytes": 1996,
+      "sha256": "9a714fbdf35c53471e2510a7243a62fa0913a32519013cf31dbd94acd45b7f44",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -893,17 +893,17 @@
           {
             "name": "CCTV12社会与法",
             "pid": "673168185",
-            "reason": "ReadTimeout"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CCTV13新闻",
             "pid": "608807423",
-            "reason": "ReadTimeout"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CCTV14少儿",
             "pid": "624878440",
-            "reason": "ReadTimeout"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CCTV15音乐",
@@ -1372,7 +1372,7 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-15T11:18:58+00:00"
+        "fetched_at": "2026-12-16T00:02:42+00:00"
       }
     }
   },
