@@ -19914,7 +19914,7 @@
       "records": [
         {
           "name": "CCTV5体育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=7d6972c996cb7870c33095cd58c796c1&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261217184334&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261217184334&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ce528f020569cbe653817110ce412d23&ddCalcu=3c2evd5a22w18a4fe0c2001516791c8b3e56&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=fbe16e509202fa4f85d4cb2187433a56&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261217203404&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261217203404&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8bf0f9c4b433b71eab9d19aad337a0c9&ddCalcu=98cbv0faa0w7fa393cd4aba49313db97b1ae&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5体育",
@@ -19927,7 +19927,7 @@
         },
         {
           "name": "CCTV5+体育赛事",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=65add03ae00caf5384cfd3c547c3b309&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261217184336&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=8.142.213.0&SecurityKey=20261217184336&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=85ce50667de58d8f2517eb7218e0ed53&ddCalcu=3855vdcaeex05ae08616277dbee5781d582f&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=5e5e835096473d53705d32ac451c32a0&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261217203406&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=8.142.213.0&SecurityKey=20261217203406&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e280a7412ba06b4253d28b6a6c366bbb&ddCalcu=beb2vb8a60x6aa37c461a26bba8026db3452&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5+体育赛事",
@@ -20490,7 +20490,7 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-17T10:48:00+00:00"
+        "fetched_at": "2026-12-17T12:38:45+00:00"
       }
     }
   }
