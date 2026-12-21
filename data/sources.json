@@ -22446,7 +22446,7 @@
       "records": [
         {
           "name": "CCTV5体育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=2c6d7789aeaa731dc72fca66aeeef66c&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261221085724&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=39.103.155.149&SecurityKey=20261221085724&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e52151e9d5aae65190a67e2c9c550ca0&ddCalcu=0ea5vc2a01w55a51ce99cd25ea7a6ea60591&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=2435d7b8405027cfed6d36201e606379&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261221163135&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261221163135&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9c30848513dbe1dcb96eac1b40262315&ddCalcu=591cv33a20w68a240845b113cdabee619dbc&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5体育",
@@ -22459,7 +22459,7 @@
         },
         {
           "name": "CCTV5+体育赛事",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=392a84ff6d8116a25705982f7ed10362&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261221085726&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=39.103.155.149&SecurityKey=20261221085726&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fd01979c781fde4fe70c909c44c19806&ddCalcu=6f0dv80a91x19ac7494cc798019fcd0e74ef&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=0d3ddd8800158086e7c21164e540a7ab&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261221163138&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=8.142.213.0&SecurityKey=20261221163138&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b20141d51ae838696365076e664975e8&ddCalcu=8be2v50a71x94a416d65e16a7e0853683669&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5+体育赛事",
@@ -22768,12 +22768,12 @@
           {
             "name": "江苏国际",
             "pid": "626064674",
-            "reason": "ReadTimeout"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "江苏教育",
             "pid": "628008321",
-            "reason": "ReadTimeout"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "江苏影视频道",
@@ -22783,7 +22783,7 @@
           {
             "name": "江苏综艺频道",
             "pid": "626065193",
-            "reason": "ReadTimeout"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "公共新闻频道",
@@ -22833,7 +22833,7 @@
           {
             "name": "宜兴新闻综合",
             "pid": "955227996",
-            "reason": "ReadTimeout"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "溧水新闻综合",
@@ -23022,7 +23022,7 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-21T01:04:43+00:00"
+        "fetched_at": "2026-12-21T08:36:51+00:00"
       }
     }
   }
