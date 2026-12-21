@@ -26,7 +26,7 @@
 
 | 列表 | M3U | 频道线路 | 数据快照（北京时间） |
 |---|---|---:|---|
-| 咪咕 | [M3U](https://raw.githubusercontent.com/wangxujin/iptv-m3u/refs/heads/main/m3u/migu.m3u) | 2 | 2026-12-22 03:47 |
+| 咪咕 | [M3U](https://raw.githubusercontent.com/wangxujin/iptv-m3u/refs/heads/main/m3u/migu.m3u) | 2 | 2026-12-22 06:53 |
 
 ## 第 8 页仍无可用来源
 
