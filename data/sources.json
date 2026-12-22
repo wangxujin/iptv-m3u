@@ -15796,7 +15796,7 @@
       "records": [
         {
           "name": "CCTV5体育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=edf7048f18170bbc3865f85a82ee0b67&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261222095907&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=39.103.155.149&SecurityKey=20261222095907&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=79ce4f6a5b536bde119928edd6ab0b32&ddCalcu=2739vbca0ewb4aaf66dad5eb8523969b1d1e&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=03ca4b9ade9f0ca0c4c1ffe643718788&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261222164326&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=39.103.155.149&SecurityKey=20261222164326&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f24a838e6ed6466fd2489b94e07262d5&ddCalcu=5fd2v24a6aw28a7308ee469ebd96844626df&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5体育",
@@ -15809,7 +15809,7 @@
         },
         {
           "name": "CCTV5+体育赛事",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=a5c5e7f355e0632534d65fe2e7cfcbbf&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261222095908&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=39.103.155.149&SecurityKey=20261222095908&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=37fcab447c6a7b5e9b16a35ef8284671&ddCalcu=1377v6fa4cx8aa2b84f4e75c36aa671bb59e&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=0eacc30ddae8f1441891f88ba64ea5ab&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261222164329&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=39.103.155.149&SecurityKey=20261222164329&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=af68b3020a497cea6eea577a52aed5b2&ddCalcu=2abfv56ad8xebaa32052a07a7459a7ecee6a&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5+体育赛事",
@@ -16278,12 +16278,12 @@
           {
             "name": "武术世界",
             "pid": "958475359",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "快乐垂钓",
             "pid": "961930263",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "建党105周年巡礼",
@@ -16293,7 +16293,7 @@
           {
             "name": "经典香港电影",
             "pid": "625703337",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "新片放映厅",
@@ -16303,17 +16303,17 @@
           {
             "name": "CHC影迷电影",
             "pid": "952383261",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "和美乡途轮播台",
             "pid": "713591450",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "南方影视",
             "pid": "614961829",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "嘉佳卡通",
@@ -16323,12 +16323,12 @@
           {
             "name": "经典动画大集合",
             "pid": "629942219",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "CETV1",
             "pid": "923287154",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "CETV2",
@@ -16363,7 +16363,7 @@
           {
             "name": "环球旅游",
             "pid": "958475356",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "ReadTimeout"
           },
           {
             "name": "梨园频道",
@@ -16372,7 +16372,7 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-22T02:06:29+00:00"
+        "fetched_at": "2026-12-22T08:50:31+00:00"
       }
     }
   }
