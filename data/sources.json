@@ -20639,7 +20639,7 @@
       "records": [
         {
           "name": "CCTV5体育",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=2039037212352d23cb0e93a0b5af54e6&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261226184559&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261226184559&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=07d4c3ddd5a68bdfab363e1557911c30&ddCalcu=0037vcda14w1ca937d5d5d15ea36683bbdaf&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=38598528e7477c17ebccc5f9e07cbc49&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261226203653&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=8.142.213.0&SecurityKey=20261226203653&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b5c4c63de62cd1635ea55325d8160901&ddCalcu=1b05v9ca04w6ca1683dd5e26325c5da1e653&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5体育",
@@ -20652,7 +20652,7 @@
         },
         {
           "name": "CCTV5+体育赛事",
-          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=e7130dc2b1ab2b43db6b48f9cfc94b4d&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261226184606&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=8.142.213.0&SecurityKey=20261226184606&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e6d8e023d3ab1045dfa2177708bb2503&ddCalcu=3e06v5da28xbeab082037d737a1b21a0f4d5&sv=10004&ct=android",
+          "url": "http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=42ca241ba1a2b4fcd2b6cd228160d018&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261226203655&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=8.142.213.0&SecurityKey=20261226203655&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8d118bf8d551423d98d947d186d6c59b&ddCalcu=b89dv51ac1x68adb6f881dd5754194d2839d&sv=10004&ct=android",
           "options": [],
           "attrs": {
             "tvg-id": "CCTV5+体育赛事",
@@ -20686,7 +20686,7 @@
           {
             "name": "CCTV1综合",
             "pid": "608807420",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "CCTV2财经",
@@ -20706,7 +20706,7 @@
           {
             "name": "CCTV6电影",
             "pid": "624878396",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "CCTV7国防军事",
@@ -20716,22 +20716,22 @@
           {
             "name": "CCTV8电视剧",
             "pid": "624878356",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CCTV9纪录",
             "pid": "673168140",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "CCTV10科教",
             "pid": "624878405",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CCTV11戏曲",
             "pid": "667987558",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "CCTV12社会与法",
@@ -20741,7 +20741,7 @@
           {
             "name": "CCTV13新闻",
             "pid": "608807423",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "CCTV14少儿",
@@ -20756,22 +20756,22 @@
           {
             "name": "CCTV17农业农村",
             "pid": "673168256",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CCTV4欧洲",
             "pid": "608807419",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CCTV4美洲",
             "pid": "608807416",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CGTN外语纪录",
             "pid": "609006487",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "CGTN阿拉伯语",
@@ -20796,7 +20796,7 @@
           {
             "name": "老故事",
             "pid": "884121956",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "发现之旅",
@@ -20821,12 +20821,12 @@
           {
             "name": "广东卫视",
             "pid": "608831231",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "北京卫视",
             "pid": "630287636",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "辽宁卫视",
@@ -20836,17 +20836,17 @@
           {
             "name": "河北卫视",
             "pid": "962042070",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "江西卫视",
             "pid": "783847495",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "河南卫视",
             "pid": "790187291",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "陕西卫视",
@@ -20861,17 +20861,17 @@
           {
             "name": "湖北卫视",
             "pid": "947472496",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "吉林卫视",
             "pid": "947472500",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "青海卫视",
             "pid": "947472506",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "东南卫视",
@@ -20896,12 +20896,12 @@
           {
             "name": "兵团卫视",
             "pid": "956923145",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "宁夏卫视",
             "pid": "738910535",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "重庆卫视",
@@ -20941,12 +20941,12 @@
           {
             "name": "南京教科频道",
             "pid": "838153729",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "南京十八频道",
             "pid": "838151753",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "体育休闲频道",
@@ -20956,17 +20956,17 @@
           {
             "name": "江苏城市频道",
             "pid": "626064714",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "江苏国际",
             "pid": "626064674",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "江苏教育",
             "pid": "628008321",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "江苏影视频道",
@@ -20976,17 +20976,17 @@
           {
             "name": "江苏综艺频道",
             "pid": "626065193",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "公共新闻频道",
             "pid": "626064693",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "盐城新闻综合",
             "pid": "639731825",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "淮安新闻综合",
@@ -21001,7 +21001,7 @@
           {
             "name": "连云港新闻综合",
             "pid": "639731715",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "宿迁新闻综合",
@@ -21011,12 +21011,12 @@
           {
             "name": "徐州新闻综合",
             "pid": "639731747",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "优漫卡通频道",
             "pid": "626064703",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "南通新闻综合",
@@ -21026,32 +21026,32 @@
           {
             "name": "宜兴新闻综合",
             "pid": "955227996",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "溧水新闻综合",
             "pid": "639737327",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "陕西银龄频道",
             "pid": "956909362",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "陕西都市青春频道",
             "pid": "956909358",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "陕西体育休闲频道",
             "pid": "956909356",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "陕西秦腔频道",
             "pid": "956909303",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "陕西新闻资讯频道",
@@ -21076,7 +21076,7 @@
           {
             "name": "吉林生活频道",
             "pid": "968553133",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "吉林综艺文化频道",
@@ -21091,17 +21091,17 @@
           {
             "name": "吉林影视频道",
             "pid": "968553184",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "吉林都市频道",
             "pid": "968553190",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "赛事最经典",
             "pid": "646596895",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "体坛名栏汇",
@@ -21111,7 +21111,7 @@
           {
             "name": "四海钓鱼",
             "pid": "637444975",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "24小时城市联赛轮播台",
@@ -21131,12 +21131,12 @@
           {
             "name": "建党105周年巡礼",
             "pid": "713600957",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "经典香港电影",
             "pid": "625703337",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "新片放映厅",
@@ -21151,12 +21151,12 @@
           {
             "name": "和美乡途轮播台",
             "pid": "713591450",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           },
           {
             "name": "南方影视",
             "pid": "614961829",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "嘉佳卡通",
@@ -21166,22 +21166,22 @@
           {
             "name": "经典动画大集合",
             "pid": "629942219",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CETV1",
             "pid": "923287154",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CETV2",
             "pid": "923287211",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "CETV4",
             "pid": "923287339",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "山东教育",
@@ -21196,12 +21196,12 @@
           {
             "name": "新动力量创一流",
             "pid": "713589837",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "中华特产",
             "pid": "959986618",
-            "reason": "KeyError"
+            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
           },
           {
             "name": "环球旅游",
@@ -21211,11 +21211,11 @@
           {
             "name": "梨园频道",
             "pid": "961930369",
-            "reason": "未返回播放地址（业务码 401，为了保障您的个人信息安全和更好的用户体验，请更新至最新版本）"
+            "reason": "KeyError"
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-26T10:50:29+00:00"
+        "fetched_at": "2026-12-26T12:41:30+00:00"
       }
     }
   }
