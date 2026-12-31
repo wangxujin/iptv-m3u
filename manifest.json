@@ -947,7 +947,7 @@
         "央视": 2
       },
       "bytes": 1996,
-      "sha256": "6a37d9e5eaab74dee720fa78bf25a3e23ebe999741fdc1c8d36c3f0b0717aea7",
+      "sha256": "314897842ff13122ed8098218f09095e37d32d242ac2be7936642908f98cf9d2",
       "file": "m3u/migu.m3u",
       "group_policy": "migu_direct",
       "source": {
@@ -1501,7 +1501,7 @@
           }
         ],
         "failed_categories": [],
-        "fetched_at": "2026-12-31T02:20:23+00:00"
+        "fetched_at": "2026-12-31T11:53:47+00:00"
       }
     }
   },
